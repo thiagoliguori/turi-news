@@ -1,79 +1,49 @@
 {
   "fonte": "A tecnologia em saúde",
   "data": "2026-12-01",
-  "geradoEm": "2026-12-01T10:12:00-03:00",
+  "geradoEm": "2026-12-01T15:42:20-03:00",
   "itens": [
     {
-      "titulo": "Google Cloud lança o Gemini for Healthcare",
-      "resumo": "Google Cloud lançou o Gemini for Healthcare, IA agêntica que integra prontuário, faturamento e agenda, com Stanford, HCA e Optum entre os clientes.",
-      "veiculo": "Google Cloud",
-      "link": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare"
+      "titulo": "RSNA 2026: rascunho de laudo por IA reduz divergências e tempo de leitura",
+      "resumo": "Aidoc relata menos divergências clínicas com laudos rascunhados por IA e a Radiology Partners, ganhos de 27% a 31% no tempo.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/"
     },
     {
-      "titulo": "OpenAI amplia o ChatGPT for Healthcare com agentes e novo modelo",
-      "resumo": "OpenAI lançou agentes que executam tarefas de ponta a ponta nos sistemas clínicos, um GPT-6.2 para saúde e mais de 20 plugins.",
-      "veiculo": "OpenAI",
-      "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+      "titulo": "Hospitais rurais do Alasca usam IA para acelerar o atendimento de AVC",
+      "resumo": "Os seis hospitais que testaram o RapidAI querem manter a ferramenta, mas ainda faltam dados publicados sobre desfechos.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
     },
     {
-      "titulo": "Neuralink recebe aval da FDA para estudo pivotal em ELA",
-      "resumo": "FDA aprovou o estudo pivotal do implante cerebral da Neuralink em pessoas com paralisia grave por ELA; mais de 30 já receberam o dispositivo.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/neuralink-receives-fda-approval-launch-pivotal-brain-implant-trial-als"
+      "titulo": "Epic promete abrir mais acesso de agentes de IA aos dados do prontuário",
+      "resumo": "No HLTH, executivos da Epic rebateram acusações de práticas anticompetitivas e prometeram facilitar a leitura de dados por IA.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records/"
     },
     {
-      "titulo": "Ant Group apresenta modelos de IA médica de peso aberto",
-      "resumo": "Ant Group, do grupo de Jack Ma, lançou modelos de IA médica de peso aberto, aprofundando a corrida das big techs chinesas na saúde.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/asia/ant-group-unveils-open-weight-medical-ai-models-and-more-briefs"
-    },
-    {
-      "titulo": "DeepHealth recebe liberação da FDA para IA de risco de câncer de mama",
-      "resumo": "DeepHealth foi liberada pela FDA para IA que estima o risco de câncer de mama pela mamografia, ajudando a personalizar o rastreamento.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/deephealth-wins-fda-clearance-ai-tool-predicts-cancer-risk"
-    },
-    {
-      "titulo": "Noom anuncia a Noom Band, seu primeiro wearable",
-      "resumo": "Noom anunciou a Noom Band, wearable que mede SpO2, sono e frequência cardíaca, com lançamento previsto para o início de 2027.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/noom-unveils-noom-band-and-more-digital-health-news"
-    },
-    {
-      "titulo": "Financiamento de saúde digital atinge US$ 7,4 bilhões impulsionado por IA",
-      "resumo": "O financiamento de saúde digital somou US$ 7,4 bilhões no 1º semestre de 2026, com poucos mega-aportes de IA concentrando quase metade do capital.",
+      "titulo": "OpenAI testa agentes que operam prontuários e portais de operadoras com CVS e Cigna",
+      "resumo": "Agentes de uso de computador navegam em sistemas para encaminhamentos, autorizações prévias e planejamento de alta.",
       "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/digital-health/digital-health-brought-74b-vc-funding-ai-powered-rebound-fuels-market"
+      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth26-cvs-health-cigna-and-ambience-collaborating-openai-test-computer-use"
     },
     {
-      "titulo": "Califórnia aprova leis que barram IA autônoma em decisões clínicas",
-      "resumo": "Califórnia sancionou leis que impedem a IA de decidir sozinha sobre o paciente, exigindo supervisão humana e regulando chatbots em saúde mental.",
-      "veiculo": "Governing",
-      "link": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own"
+      "titulo": "John Doerr lança a Tom Health, empresa de IA para atenção primária",
+      "resumo": "Derivada da Lumeris, a ferramenta acompanha a saúde populacional e sugere os próximos passos para cada paciente.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/16/ai-company-tom-health-fix-primary-care-new-tool/"
     },
     {
-      "titulo": "Senado avalia o PL 931/2026 com diretrizes para IA na saúde",
-      "resumo": "Senado avalia o PL 931/2026, que fixa princípios éticos e diretrizes para a IA na saúde, com foco em capacitação e redução de desigualdades.",
-      "veiculo": "Agência Senado",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-avalia-diretrizes-para-uso-da-inteligencia-artificial-na-saude"
+      "titulo": "Elligint Health compra a israelense Laguna Health, de IA conversacional",
+      "resumo": "Negócio estimado em dezenas de milhões de dólares leva IA de apoio a gestores de cuidado para operadoras de saúde.",
+      "veiculo": "CTech (Calcalist)",
+      "link": "https://www.calcalistech.com/ctechnews/article/r1p11yxmafx"
     },
     {
-      "titulo": "Só 18% dos estabelecimentos de saúde brasileiros usam IA",
-      "resumo": "Pesquisa TIC Saúde 2025 aponta que só 18% dos estabelecimentos de saúde do Brasil usam IA, contra 71% dos hospitais nos EUA.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
-    },
-    {
-      "titulo": "Médicos adotam IA em hospitais dos EUA: o que os pacientes vão notar",
-      "resumo": "Hospitais usam IA para transcrever consultas e gerar resumos, permitindo que o médico volte a olhar o paciente em vez do teclado.",
-      "veiculo": "KCUR",
-      "link": "https://www.kcur.org/health/2026-12-01/doctors-are-embracing-ai-in-kansas-city-hospitals-heres-what-patients-may-notice"
-    },
-    {
-      "titulo": "FDA abre consulta pública sobre dispositivos médicos com IA generativa",
-      "resumo": "FDA publicou documento de discussão sobre como regular dispositivos médicos com IA generativa, incluindo modelos de fundação e sistemas agênticos.",
-      "veiculo": "FDA",
-      "link": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices"
+      "titulo": "Resposta certa de IA em saúde ainda pode causar dano, alertam especialistas",
+      "resumo": "Artigo propõe avaliar chatbots pelo efeito no comportamento de saúde das pessoas, não só pela precisão da resposta.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/10/ai-health-advice-accuracy-messaging-risk-behavioral-benchmarking/"
     }
   ]
 }
