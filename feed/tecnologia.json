@@ -1,49 +1,79 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-11-28",
-  "geradoEm": "2026-11-28T08:58:49-03:00",
+  "data": "2026-12-01",
+  "geradoEm": "2026-12-01T10:12:00-03:00",
   "itens": [
     {
-      "titulo": "Apple e OpenEvidence lançam estudo com app experimental de conversa sobre saúde",
-      "resumo": "As empresas iniciaram um estudo em torno de um aplicativo de chat de saúde movido a IA, ainda em caráter experimental.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/15/apple-openevidence-launch-health-chat-app-experiment-ai/"
+      "titulo": "Google Cloud lança o Gemini for Healthcare",
+      "resumo": "Google Cloud lançou o Gemini for Healthcare, IA agêntica que integra prontuário, faturamento e agenda, com Stanford, HCA e Optum entre os clientes.",
+      "veiculo": "Google Cloud",
+      "link": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare"
     },
     {
-      "titulo": "Tennr e OpenAI testam agentes de IA na autorização prévia de procedimentos",
-      "resumo": "Piloto compara precisão e consistência dos agentes da OpenAI com as da equipe humana em pedidos de autorização prévia.",
+      "titulo": "OpenAI amplia o ChatGPT for Healthcare com agentes e novo modelo",
+      "resumo": "OpenAI lançou agentes que executam tarefas de ponta a ponta nos sistemas clínicos, um GPT-6.2 para saúde e mais de 20 plugins.",
+      "veiculo": "OpenAI",
+      "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+    },
+    {
+      "titulo": "Neuralink recebe aval da FDA para estudo pivotal em ELA",
+      "resumo": "FDA aprovou o estudo pivotal do implante cerebral da Neuralink em pessoas com paralisia grave por ELA; mais de 30 já receberam o dispositivo.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/tennr-openai-test-ai-agents-prior-authorization"
+      "link": "https://www.mobihealthnews.com/news/neuralink-receives-fda-approval-launch-pivotal-brain-implant-trial-als"
     },
     {
-      "titulo": "FDA aprova estudo pivotal do implante cerebral da Neuralink para ELA",
-      "resumo": "A aprovação libera o ensaio pivotal da interface cérebro-computador em pacientes com ELA, mas não a comercialização do dispositivo.",
+      "titulo": "Ant Group apresenta modelos de IA médica de peso aberto",
+      "resumo": "Ant Group, do grupo de Jack Ma, lançou modelos de IA médica de peso aberto, aprofundando a corrida das big techs chinesas na saúde.",
       "veiculo": "MobiHealthNews",
-      "link": "https://mobihealthnews.com/news/neuralink-receives-fda-approval-launch-pivotal-brain-implant-trial-als"
+      "link": "https://www.mobihealthnews.com/news/asia/ant-group-unveils-open-weight-medical-ai-models-and-more-briefs"
     },
     {
-      "titulo": "DiMe lança guia para decidir onde a IA vale a pena na navegação do paciente",
-      "resumo": "Framework aberto ajuda sistemas de saúde a mapear falhas em encaminhamentos antes de decidir se a IA resolve o problema.",
+      "titulo": "DeepHealth recebe liberação da FDA para IA de risco de câncer de mama",
+      "resumo": "DeepHealth foi liberada pela FDA para IA que estima o risco de câncer de mama pela mamografia, ajudando a personalizar o rastreamento.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/dime-releases-framework-guide-ai-investment-care-navigation"
+      "link": "https://www.mobihealthnews.com/news/deephealth-wins-fda-clearance-ai-tool-predicts-cancer-risk"
     },
     {
-      "titulo": "Doximity leva IA clínica a médicos do NewYork-Presbyterian dentro do Epic",
-      "resumo": "Clínicos do NYP, Columbia e Weill Cornell passam a usar IA para consultar evidências e rascunhar notas de consulta.",
+      "titulo": "Noom anuncia a Noom Band, seu primeiro wearable",
+      "resumo": "Noom anunciou a Noom Band, wearable que mede SpO2, sono e frequência cardíaca, com lançamento previsto para o início de 2027.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/doximity-brings-clinical-ai-newyork-presbyterian"
+      "link": "https://www.mobihealthnews.com/news/noom-unveils-noom-band-and-more-digital-health-news"
     },
     {
-      "titulo": "Zus Health capta US$ 33 milhões para a camada de dados da IA em saúde",
-      "resumo": "Série B financia inteligência clínica com IA e mais conectividade com redes de dados de saúde.",
+      "titulo": "Financiamento de saúde digital atinge US$ 7,4 bilhões impulsionado por IA",
+      "resumo": "O financiamento de saúde digital somou US$ 7,4 bilhões no 1º semestre de 2026, com poucos mega-aportes de IA concentrando quase metade do capital.",
       "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/health-tech/zus-health-secures-33m-build-infrastructure-ai-powered-clinical-workflows"
+      "link": "https://www.fiercehealthcare.com/digital-health/digital-health-brought-74b-vc-funding-ai-powered-rebound-fuels-market"
     },
     {
-      "titulo": "Hone Health levanta US$ 228 milhões para plataforma de longevidade com IA",
-      "resumo": "Rodada mistura capital e financiamento de crescimento para ampliar um sistema de IA que integra dados e personaliza o cuidado.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings"
+      "titulo": "Califórnia aprova leis que barram IA autônoma em decisões clínicas",
+      "resumo": "Califórnia sancionou leis que impedem a IA de decidir sozinha sobre o paciente, exigindo supervisão humana e regulando chatbots em saúde mental.",
+      "veiculo": "Governing",
+      "link": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own"
+    },
+    {
+      "titulo": "Senado avalia o PL 931/2026 com diretrizes para IA na saúde",
+      "resumo": "Senado avalia o PL 931/2026, que fixa princípios éticos e diretrizes para a IA na saúde, com foco em capacitação e redução de desigualdades.",
+      "veiculo": "Agência Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-avalia-diretrizes-para-uso-da-inteligencia-artificial-na-saude"
+    },
+    {
+      "titulo": "Só 18% dos estabelecimentos de saúde brasileiros usam IA",
+      "resumo": "Pesquisa TIC Saúde 2025 aponta que só 18% dos estabelecimentos de saúde do Brasil usam IA, contra 71% dos hospitais nos EUA.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
+    },
+    {
+      "titulo": "Médicos adotam IA em hospitais dos EUA: o que os pacientes vão notar",
+      "resumo": "Hospitais usam IA para transcrever consultas e gerar resumos, permitindo que o médico volte a olhar o paciente em vez do teclado.",
+      "veiculo": "KCUR",
+      "link": "https://www.kcur.org/health/2026-12-01/doctors-are-embracing-ai-in-kansas-city-hospitals-heres-what-patients-may-notice"
+    },
+    {
+      "titulo": "FDA abre consulta pública sobre dispositivos médicos com IA generativa",
+      "resumo": "FDA publicou documento de discussão sobre como regular dispositivos médicos com IA generativa, incluindo modelos de fundação e sistemas agênticos.",
+      "veiculo": "FDA",
+      "link": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices"
     }
   ]
 }
