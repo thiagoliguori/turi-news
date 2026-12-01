@@ -1,49 +1,49 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-11-28",
-  "geradoEm": "2026-11-28T08:58:44-03:00",
+  "data": "2026-12-01",
+  "geradoEm": "2026-12-01T15:42:14-03:00",
   "itens": [
     {
-      "titulo": "Só 18% dos estabelecimentos de saúde brasileiros usam IA",
-      "resumo": "Pesquisa TIC Saúde do Cetic.br mostra adoção de IA em 18% dos estabelecimentos, subindo para 31% nos com mais de 50 leitos.",
+      "titulo": "Uso de IA na decisão médica passa a ser registrado no prontuário",
+      "resumo": "Resolução do CFM exige que o médico registre no prontuário o uso de IA e que hospitais auditem cada sistema.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
+      "link": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
     },
     {
-      "titulo": "Governo anuncia R$ 120 milhões para pesquisa clínica, com R$ 20 milhões para IA",
-      "resumo": "Investimento gerido pela Finep amplia pesquisas clínicas para o SUS e reserva R$ 20 milhões a soluções de IA e ferramentas digitais.",
+      "titulo": "Ministério da Saúde firma acordo com a ImpulsoGov para usar IA na comunicação do SUS",
+      "resumo": "Cooperação de cinco anos, sem repasse de recursos, vai aprimorar mensagens e assistentes virtuais para usuários do SUS.",
       "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-anuncia-r-120-milhoes-para-ampliar-pesquisas-clinicas-e-acelerar-o-desenvolvimento-de-novos-tratamentos-para-o-sus"
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
     },
     {
-      "titulo": "UTIs de hospitais públicos já contam com apoio de IA, mostra a Radis",
-      "resumo": "Seis hospitais públicos têm 60 leitos de UTI ligados a uma central no HC-USP; meta é chegar a 280 leitos em 14 instituições.",
-      "veiculo": "Radis (Fiocruz)",
-      "link": "https://radis.ensp.fiocruz.br/reportagem/saude-digital/inteligencia-artificial-a-servico-da-saude/"
+      "titulo": "Ministério da Saúde e INCA lançam Atlas Tumoral para oncologia de precisão no SUS",
+      "resumo": "Plataforma de R$ 8,7 milhões cruza dados genéticos e clínicos e usa IA para buscar marcadores de diagnóstico precoce.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-e-inca-lancam-atlas-tumoral-para-ampliar-a-oncologia-de-precisao-no-sus"
     },
     {
-      "titulo": "IA do Hospital São Camilo acompanhou 2 mil atendimentos de pronto-socorro em seis meses",
-      "resumo": "Ferramenta usada por 30 médicos gera sugestões revisadas pelo médico e transforma dados do prontuário em informação de gestão.",
+      "titulo": "Agente de IA da Hapvida apoia a venda de mais de 3 mil planos pelo WhatsApp",
+      "resumo": "A EugênIA elevou em dois pontos percentuais a conversão de vendas nos primeiros 45 dias de operação.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+      "link": "https://saudedigitalnews.com.br/25/11/2026/hapvida-amplia-atendimento-digital-com-agente-de-inteligencia-artificial/"
     },
     {
-      "titulo": "Unimed Paranavaí amplia em 235% a captação de idosos para atenção primária",
-      "resumo": "Com a plataforma da Nilo, a cooperativa captou entre janeiro e julho de 2026 mais idosos do que em todo o ano de 2025.",
+      "titulo": "IA reduz de dois dias para duas horas os relatórios de home care",
+      "resumo": "A Sinconecta usa IA para gerar os relatórios mensais enviados às operadoras e liberar tempo da equipe assistencial.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/27/11/2026/com-tecnologia-da-nilo-unimed-paranavai-amplia-em-235-o-numero-de-idosos-captados-para-atencao-primaria/"
+      "link": "https://saudedigitalnews.com.br/27/11/2026/ia-reduz-de-dois-dias-para-duas-horas-a-elaboracao-de-relatorios-de-home-care/"
     },
     {
-      "titulo": "UNA-SUS, Fiocruz e Ministério lançam livro sobre formação em saúde digital",
-      "resumo": "Obra lançada no 2º Encontro Internacional de Saúde Digital reúne resultados de pesquisa nacional sobre formação profissional feita entre 2023 e 2026.",
-      "veiculo": "UNA-SUS",
-      "link": "https://www.unasus.gov.br/noticia/una-sus-fiocruz-e-ministerio-da-saude-lancam-livro-sobre-formacao-em-saude-digital-no-brasil"
-    },
-    {
-      "titulo": "Medcloud lança assistente de voz que ajuda o radiologista a escrever o laudo",
-      "resumo": "A Laraa Max conversa com o radiologista durante a redação do laudo, sem substituir a decisão clínica do especialista.",
+      "titulo": "Urgência e emergência são 26% dos laudos de telediagnóstico no Norte e Nordeste",
+      "resumo": "Levantamento com 1,47 milhão de laudos em 356 municípios mostra a tomografia como principal exame nesses casos.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/25/11/2026/medcloud-lanca-a-laraa-max-a-assistente-de-voz-que-conversa-com-o-radiologista-para-escrever-o-laudo-2/"
+      "link": "https://saudedigitalnews.com.br/27/11/2026/urgencia-e-emergencia-respondem-por-26-dos-laudos-de-telediagnostico-em-quatro-estados-do-norte-e-nordeste/"
+    },
+    {
+      "titulo": "Teleconsultas crescem 20%, mas faltas são três vezes maiores que no presencial",
+      "resumo": "Dados da BoaConsulta mostram taxa de faltas de 26% nas teleconsultas contra 8% nas consultas presenciais.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/18/11/2026/teleconsultas-crescem-20-mas-taxa-de-faltas-e-mais-de-tres-vezes-maior-que-no-atendimento-presencial/"
     }
   ]
 }
