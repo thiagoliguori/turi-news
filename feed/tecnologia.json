@@ -1,49 +1,37 @@
 {
   "fonte": "A tecnologia em saúde",
   "data": "2026-12-01",
-  "geradoEm": "2026-12-01T15:42:20-03:00",
+  "geradoEm": "2026-12-01T15:45:30-03:00",
   "itens": [
     {
-      "titulo": "RSNA 2026: rascunho de laudo por IA reduz divergências e tempo de leitura",
-      "resumo": "Aidoc relata menos divergências clínicas com laudos rascunhados por IA e a Radiology Partners, ganhos de 27% a 31% no tempo.",
+      "titulo": "Apple e OpenEvidence lançam app experimental de chat de saúde",
+      "resumo": "Estudo anunciado no HLTH testa um assistente de IA que o usuário pode conectar aos próprios dados de saúde.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/"
+      "link": "https://www.statnews.com/2026/11/15/apple-openevidence-launch-health-chat-app-experiment-ai/"
     },
     {
-      "titulo": "Hospitais rurais do Alasca usam IA para acelerar o atendimento de AVC",
-      "resumo": "Os seis hospitais que testaram o RapidAI querem manter a ferramenta, mas ainda faltam dados publicados sobre desfechos.",
+      "titulo": "Califórnia proíbe médicos de IA; artigo defende seguir o modelo de Utah",
+      "resumo": "Autores pedem sandboxes regulatórios como o de Utah, onde IA renova receitas de remédios para doenças crônicas.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
+      "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/"
     },
     {
-      "titulo": "Epic promete abrir mais acesso de agentes de IA aos dados do prontuário",
-      "resumo": "No HLTH, executivos da Epic rebateram acusações de práticas anticompetitivas e prometeram facilitar a leitura de dados por IA.",
+      "titulo": "O que as eleições de meio de mandato nos EUA significam para a IA em saúde",
+      "resumo": "Resultados podem definir se mais estados adotam sandboxes de IA e como o Congresso trata a supervisão da FDA.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records/"
+      "link": "https://www.statnews.com/2026/11/05/midterms-shape-future-ai-in-health-care-fda/"
     },
     {
-      "titulo": "OpenAI testa agentes que operam prontuários e portais de operadoras com CVS e Cigna",
-      "resumo": "Agentes de uso de computador navegam em sistemas para encaminhamentos, autorizações prévias e planejamento de alta.",
+      "titulo": "IA e custo dominam o HLTH 2026: seis lições do evento",
+      "resumo": "Gasto com IA em saúde chega a US$ 3,7 bilhões no ano; UC San Diego cortou 630 horas semanais de telefone.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/ai-affordability-glp-1s-longevity-hlth-2026-takeaways/875048/"
+    },
+    {
+      "titulo": "Viz.ai se une à associação de saúde rural dos EUA para levar IA a hospitais rurais",
+      "resumo": "Diretor clínico da Viz.ai detalha no HLTH os objetivos da parceria com a National Rural Health Association.",
       "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth26-cvs-health-cigna-and-ambience-collaborating-openai-test-computer-use"
-    },
-    {
-      "titulo": "John Doerr lança a Tom Health, empresa de IA para atenção primária",
-      "resumo": "Derivada da Lumeris, a ferramenta acompanha a saúde populacional e sugere os próximos passos para cada paciente.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/16/ai-company-tom-health-fix-primary-care-new-tool/"
-    },
-    {
-      "titulo": "Elligint Health compra a israelense Laguna Health, de IA conversacional",
-      "resumo": "Negócio estimado em dezenas de milhões de dólares leva IA de apoio a gestores de cuidado para operadoras de saúde.",
-      "veiculo": "CTech (Calcalist)",
-      "link": "https://www.calcalistech.com/ctechnews/article/r1p11yxmafx"
-    },
-    {
-      "titulo": "Resposta certa de IA em saúde ainda pode causar dano, alertam especialistas",
-      "resumo": "Artigo propõe avaliar chatbots pelo efeito no comportamento de saúde das pessoas, não só pela precisão da resposta.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/10/ai-health-advice-accuracy-messaging-risk-behavioral-benchmarking/"
+      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth-2026-vizais-chief-clinical-officer-takeaways-goals-national-rural"
     }
   ]
 }
