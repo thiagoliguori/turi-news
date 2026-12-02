@@ -1,37 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-01",
-  "geradoEm": "2026-12-01T15:45:30-03:00",
+  "data": "2026-12-02",
+  "geradoEm": "2026-12-02T08:20:42-03:00",
   "itens": [
     {
-      "titulo": "Apple e OpenEvidence lançam app experimental de chat de saúde",
-      "resumo": "Estudo anunciado no HLTH testa um assistente de IA que o usuário pode conectar aos próprios dados de saúde.",
+      "titulo": "Pesquisadores de Stanford propõem taxonomia comum para avaliar IA médica",
+      "resumo": "Nigam Shah e coautor contam ao menos 700 novos benchmarks de IA médica em 2026 e defendem um consórcio no modelo da Gene Ontology.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/15/apple-openevidence-launch-health-chat-app-experiment-ai/"
+      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/"
     },
     {
-      "titulo": "Califórnia proíbe médicos de IA; artigo defende seguir o modelo de Utah",
-      "resumo": "Autores pedem sandboxes regulatórios como o de Utah, onde IA renova receitas de remédios para doenças crônicas.",
+      "titulo": "Regulação da IA generativa em radiologia segue em aberto na FDA",
+      "resumo": "No RSNA, dirigentes da FDA foram questionados; radiologia responde por 76% dos 1.614 dispositivos com IA autorizados pela agência.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/"
+      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
     },
     {
-      "titulo": "O que as eleições de meio de mandato nos EUA significam para a IA em saúde",
-      "resumo": "Resultados podem definir se mais estados adotam sandboxes de IA e como o Congresso trata a supervisão da FDA.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/05/midterms-shape-future-ai-in-health-care-fda/"
+      "titulo": "FDA libera duas ferramentas de IA da Qure.ai para tomografia de tórax",
+      "resumo": "Produtos com 510(k) avaliam nódulos pulmonares e cálcio nas artérias coronárias em exames de TC de tórax.",
+      "veiculo": "Radiology Business",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans"
     },
     {
-      "titulo": "IA e custo dominam o HLTH 2026: seis lições do evento",
-      "resumo": "Gasto com IA em saúde chega a US$ 3,7 bilhões no ano; UC San Diego cortou 630 horas semanais de telefone.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/ai-affordability-glp-1s-longevity-hlth-2026-takeaways/875048/"
+      "titulo": "Oura compra a Counsel Health por US$ 625 milhões e entra na atenção primária com IA",
+      "resumo": "Counsel combina chat de IA com acesso a médicos; fabricante do anel tem mais de 6 milhões de membros.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/oura-acquire-counsel-health-625m"
     },
     {
-      "titulo": "Viz.ai se une à associação de saúde rural dos EUA para levar IA a hospitais rurais",
-      "resumo": "Diretor clínico da Viz.ai detalha no HLTH os objetivos da parceria com a National Rural Health Association.",
+      "titulo": "CVS Health, Cigna, Abridge e Ambience testam agentes de IA da OpenAI que operam o computador",
+      "resumo": "Agentes fazem encaminhamentos e autorizações prévias; OpenAI diz que 99% de 325 tarefas revisadas foram seguras, em avaliação própria.",
       "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth-2026-vizais-chief-clinical-officer-takeaways-goals-national-rural"
+      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth26-cvs-health-cigna-and-ambience-collaborating-openai-test-computer-use"
+    },
+    {
+      "titulo": "Universidade de Auckland testa coach de IA para diabetes tipo 2",
+      "resumo": "Piloto com 10 pacientes compara o DiNa ao mySugr; autores frisam que é ferramenta de educação, sem prova de benefício clínico.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://mobihealthnews.com/news/anz/university-auckland-puts-ai-diabetes-coach-trial"
     }
   ]
 }
