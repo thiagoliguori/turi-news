@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-01",
-  "geradoEm": "2026-12-01T15:45:25-03:00",
+  "data": "2026-12-02",
+  "geradoEm": "2026-12-02T08:20:36-03:00",
   "itens": [
     {
-      "titulo": "IA do Hospital São Camilo acompanha 2 mil atendimentos no pronto-socorro em seis meses",
-      "resumo": "Plataforma transcreve a consulta, estrutura a anamnese e sugere hipóteses e condutas; médicos deram nota média de 4,3 de 5.",
+      "titulo": "Lauduz lança Telekit 3.0, clínica digital portátil para reduzir filas do SUS",
+      "resumo": "Equipamento faz mais de 20 tipos de exame laboratorial com resultado em até 20 minutos; empresa já atua em 12 estados.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+      "link": "https://saudedigitalnews.com.br/30/11/2026/lauduz-lanca-telekit-3-0-e-investe-em-ecossistema-de-saude-especializado-para-zerar-filas-do-sus"
     },
     {
-      "titulo": "Governo anuncia R$ 120 milhões para pesquisa clínica, com R$ 20 milhões para IA",
-      "resumo": "Recursos geridos pela Finep financiam ensaios clínicos, plataformas tecnológicas e soluções de IA e ferramentas digitais para o SUS.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/governo-do-brasil-anuncia-r-120-milhoes-para-ampliar-pesquisas-clinicas-e-acelerar-o-desenvolvimento-de-novos-tratamentos-para-o-sus"
+      "titulo": "Goiás lança edital de R$ 2 milhões para startups de inteligência artificial",
+      "resumo": "Dez startups de todo o país receberão R$ 200 mil cada, sem participação societária; inscrições vão até fevereiro de 2027.",
+      "veiculo": "Agência Goiás",
+      "link": "https://agencia.go.gov.br/goias-lanca-edital-de-r-2-milhoes-para-startups-de-ia"
     },
     {
-      "titulo": "Só 18% dos estabelecimentos de saúde brasileiros usam IA, aponta TIC Saúde",
-      "resumo": "Índice sobe para 31% entre unidades com mais de 50 leitos; uso se concentra em tarefas operacionais e IA generativa.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
-    },
-    {
-      "titulo": "Marco regulatório de IA pode avançar em 2026, mas dúvidas na saúde persistem",
-      "resumo": "PL 2.338 aguarda parecer na Câmara e o PL 931, específico para saúde, segue sem data de votação no Senado.",
+      "titulo": "China dobra participação em ensaios clínicos e pressiona o Brasil na inovação farmacêutica",
+      "resumo": "Fatia chinesa dos estudos clínicos globais foi de 9% para 17% entre 2019 e 2025, segundo debate com a Interfarma.",
       "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/marco-regulatorio-2026-enquanto-duvidas-regulatorias-persistem/"
+      "link": "https://futurodasaude.com.br/inovacao-farmaceutica-pesquisa-acesso-desafios-novo-mapa/"
     },
     {
-      "titulo": "Ministério da Saúde lança novo regimento interno com foco em saúde digital",
-      "resumo": "Documento com 874 artigos redefine as competências das secretarias e dá destaque à saúde digital e à telessaúde.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-lanca-novo-regimento-interno-com-foco-em-inovacao-e-saude-digital"
+      "titulo": "Siemens Healthineers leva ao RSNA tomógrafo de contagem de fótons mais acessível",
+      "resumo": "Naeotom Alpha.Pure usa fonte única e reconstrução por aprendizado profundo; sistemas da empresa já examinaram mais de 5 milhões de pacientes.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/01/12/2026/siemens-healthineers-amplia-acesso-a-tomografia-computadorizada-por-contagem-de-fotons/"
     },
     {
-      "titulo": "Webinário gratuito discute oportunidades e desafios da IA no SUS nesta quarta",
-      "resumo": "Evento online da USP com apoio do MGI acontece em 2 de dezembro, das 9h às 11h.",
-      "veiculo": "Ministério da Gestão e da Inovação",
-      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-vai-discutir-oportunidades-e-desafios-da-inteligencia-artificial-no-sus"
+      "titulo": "Parcerias entre Brasil e Dinamarca avançam em saúde, regulação e IA em radiologia",
+      "resumo": "Artigo cita cooperação entre Anvisa e agência dinamarquesa até 2028 e IA da Radiobotics com One Laudos para detectar fraturas.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/01/12/2026/saude-e-inovacao-aproximam-brasil-e-dinamarca/"
+    },
+    {
+      "titulo": "Falta de respeito já pesa tanto quanto o burnout na decisão de médicos trocarem de emprego",
+      "resumo": "Pesquisa da Bain com 400 médicos americanos mostra satisfação no menor nível desde 2017; um em cada quatro avalia mudar.",
+      "veiculo": "Chief Healthcare Executive",
+      "link": "https://chiefhealthcareexecutive.com/view/physicians-now-cite-a-lack-of-respect-as-often-as-burnout-when-weighing-a-job-change-bain-survey-finds"
     }
   ]
 }
