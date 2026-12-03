@@ -1,43 +1,73 @@
 {
   "fonte": "A saúde em News",
   "data": "2026-12-03",
-  "geradoEm": "2026-12-03T08:09:06-03:00",
+  "geradoEm": "2026-12-03T09:20:38-03:00",
   "itens": [
     {
-      "titulo": "Ministério da Saúde e ImpulsoGov ampliam uso de dados e IA na comunicação com usuários do SUS",
-      "resumo": "Acordo de cinco anos, sem repasse de recursos, prevê mensagens direcionadas, como lembretes a 15 milhões de mulheres com preventivo atrasado.",
-      "veiculo": "Agência Gov",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
+      "titulo": "Porto Saúde recebe US$ 80 milhões do IFC (Banco Mundial) e mira aquisições",
+      "resumo": "IFC, braço do Banco Mundial, aporta US$ 80 mi na Porto Saúde (3,5%); metade vai para aquisições.",
+      "veiculo": "Bloomberg Línea",
+      "link": "https://www.bloomberglinea.com.br/negocios/com-ifc-como-socio-porto-saude-tera-us-40-milhoes-para-ma-diz-diretor/"
     },
     {
-      "titulo": "Privacidade lidera preocupações dos brasileiros com IA, aponta Fundação Itaú",
-      "resumo": "Pesquisa com Datafolha ouviu 3.180 pessoas; 49% temem coleta descontrolada de dados pessoais e 93% veem perigo em IA sem regras.",
-      "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros"
+      "titulo": "Rivio atrai ex-CTO da Wildlife e passa de R$ 1 bilhão de valuation",
+      "resumo": "Rivio, de IA para faturamento hospitalar, atrai ex-CTO da Wildlife e passa de R$ 1 bi de valuation.",
+      "veiculo": "Bloomberg Línea",
+      "link": "https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/"
     },
     {
-      "titulo": "SUS e Einstein criam app de IA para triagem de doenças de pele negligenciadas",
-      "resumo": "CUTIS-AI funciona sem internet, acerta cerca de 80% dos casos e foi treinado com 4 mil imagens de 1,4 mil pacientes.",
-      "veiculo": "Medicina S/A",
-      "link": "https://medicinasa.com.br/sus-einstein-ia/"
+      "titulo": "Charcot (Voa Health): uso do assistente de IA médica dobra em um trimestre",
+      "resumo": "Charcot, assistente de IA da Voa Health, dobra uso em um trimestre; adoção entre médicos ativos sobe a 62%.",
+      "veiculo": "Startupi",
+      "link": "https://startupi.com.br/inteligencia-artificial-charcot-avanca-na-voa-health-e-expande-adocao-em-rotinas-medicas/"
     },
     {
-      "titulo": "Brasil é 65º de 70 países em adoção de IA, e a saúde precisa aprender com a história",
-      "resumo": "Teresa Sacchetta cita ranking do IMD e TIC Saúde, que mostra só 18% dos estabelecimentos usando IA no país.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/saude-historia-grandes-tecnologias-teresa-sacchetta/"
+      "titulo": "Anvisa aprova a primeira caneta de semaglutida sintética do Brasil",
+      "resumo": "Anvisa aprova o Moduclick, primeira semaglutida sintética do Brasil, para peso e diabetes tipo 2.",
+      "veiculo": "CBN Caruaru",
+      "link": "https://cbncaruaru.com/2026/12/02/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica/"
     },
     {
-      "titulo": "USP e governo federal debatem oportunidades e riscos da IA no SUS",
-      "resumo": "Webinário de 2 de dezembro partiu da TIC Saúde: IA chega a 31% dos estabelecimentos com mais de 50 leitos.",
-      "veiculo": "Ministério da Gestão e da Inovação",
-      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-vai-discutir-oportunidades-e-desafios-da-inteligencia-artificial-no-sus"
+      "titulo": "ANS abre consultas públicas para a sociedade avaliar seus serviços",
+      "resumo": "ANS abre quatro consultas públicas, até 18/12, para operadoras, prestadores e cidadãos avaliarem seus serviços.",
+      "veiculo": "Revista Apólice",
+      "link": "https://revistaapolice.com.br/2026/12/ans-abre-consultas-para-avaliacao-de-servicos-publicos/"
     },
     {
-      "titulo": "IA na saúde deve servir para acelerar consultas ou para melhorar o cuidado, questiona artigo",
-      "resumo": "Autores da Texas A&M e da Henry Ford Health propõem cinco salvaguardas na Mayo Clinic Proceedings, incluindo supervisão humana.",
-      "veiculo": "Texas A&M Today",
-      "link": "https://stories.tamu.edu/news/2026/12/02/ai-can-make-healthcare-more-efficient-but-should-it/"
+      "titulo": "Startups brasileiras de IA captam US$ 449 milhões em 2026",
+      "resumo": "Startups brasileiras de IA captam US$ 449 mi em 2026, alta de 58%; 94% vão para empresas AI-Native.",
+      "veiculo": "Exame",
+      "link": "https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/"
+    },
+    {
+      "titulo": "OMS e Iarc: 37,8% dos casos de câncer no mundo são evitáveis",
+      "resumo": "OMS e Iarc: 37,8% dos casos de câncer de 2022 foram evitáveis; tabagismo responde por 15,1%.",
+      "veiculo": "Exame (Nature Medicine)",
+      "link": "https://exame.com/ciencia/dois-habitos-estao-ligados-a-quase-metade-dos-casos-evitaveis-de-cancer-no-mundo-veja-quais/"
+    },
+    {
+      "titulo": "Maior estudo de cirurgia robótica no joelho mostra o limite da tecnologia",
+      "resumo": "Maior estudo de cirurgia robótica no joelho (Lancet) mostra mais precisão, mas sem ganho em dor ou recuperação.",
+      "veiculo": "Exame (The Lancet)",
+      "link": "https://exame.com/ciencia/cirurgia-robotica-no-joelho-vale-a-pena-maior-estudo-revela-limite-da-tecnologia/"
+    },
+    {
+      "titulo": "Nanorrobôs do Caltech levam quimioterapia direto ao cérebro",
+      "resumo": "Caltech cria nanorrobôs que levam quimioterapia ao cérebro e prolongam sobrevida em camundongos com glioblastoma.",
+      "veiculo": "Exame (Science Robotics)",
+      "link": "https://exame.com/ciencia/cientistas-criam-nanorrobos-que-levam-remedios-contra-o-cancer-diretamente-ao-cerebro/"
+    },
+    {
+      "titulo": "Novo composto queima gordura mesmo com dieta ruim, em testes com animais",
+      "resumo": "Composto CPACC reduz ganho de peso em camundongos mesmo com dieta ruim; ainda sem testes em humanos.",
+      "veiculo": "Exame",
+      "link": "https://exame.com/ciencia/alem-das-canetas-emagrecedoras-novo-medicamento-estimula-queima-de-gordura-mesmo-com-dieta-calorica/"
+    },
+    {
+      "titulo": "Sildenafil, princípio ativo do Viagra, pode limitar metástases",
+      "resumo": "Sildenafil, do Viagra, pode limitar metástases segundo o Weizmann; dados observacionais, sem prova de causa.",
+      "veiculo": "Exame (Cancer Research)",
+      "link": "https://exame.com/ciencia/viagra-contra-o-cancer-cientistas-descobrem-mecanismo-que-pode-limitar-metastases/"
     }
   ]
 }
