@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-02",
-  "geradoEm": "2026-12-02T08:20:36-03:00",
+  "data": "2026-12-03",
+  "geradoEm": "2026-12-03T08:09:06-03:00",
   "itens": [
     {
-      "titulo": "Lauduz lança Telekit 3.0, clínica digital portátil para reduzir filas do SUS",
-      "resumo": "Equipamento faz mais de 20 tipos de exame laboratorial com resultado em até 20 minutos; empresa já atua em 12 estados.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/30/11/2026/lauduz-lanca-telekit-3-0-e-investe-em-ecossistema-de-saude-especializado-para-zerar-filas-do-sus"
+      "titulo": "Ministério da Saúde e ImpulsoGov ampliam uso de dados e IA na comunicação com usuários do SUS",
+      "resumo": "Acordo de cinco anos, sem repasse de recursos, prevê mensagens direcionadas, como lembretes a 15 milhões de mulheres com preventivo atrasado.",
+      "veiculo": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
     },
     {
-      "titulo": "Goiás lança edital de R$ 2 milhões para startups de inteligência artificial",
-      "resumo": "Dez startups de todo o país receberão R$ 200 mil cada, sem participação societária; inscrições vão até fevereiro de 2027.",
-      "veiculo": "Agência Goiás",
-      "link": "https://agencia.go.gov.br/goias-lanca-edital-de-r-2-milhoes-para-startups-de-ia"
+      "titulo": "Privacidade lidera preocupações dos brasileiros com IA, aponta Fundação Itaú",
+      "resumo": "Pesquisa com Datafolha ouviu 3.180 pessoas; 49% temem coleta descontrolada de dados pessoais e 93% veem perigo em IA sem regras.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros"
     },
     {
-      "titulo": "China dobra participação em ensaios clínicos e pressiona o Brasil na inovação farmacêutica",
-      "resumo": "Fatia chinesa dos estudos clínicos globais foi de 9% para 17% entre 2019 e 2025, segundo debate com a Interfarma.",
+      "titulo": "SUS e Einstein criam app de IA para triagem de doenças de pele negligenciadas",
+      "resumo": "CUTIS-AI funciona sem internet, acerta cerca de 80% dos casos e foi treinado com 4 mil imagens de 1,4 mil pacientes.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/sus-einstein-ia/"
+    },
+    {
+      "titulo": "Brasil é 65º de 70 países em adoção de IA, e a saúde precisa aprender com a história",
+      "resumo": "Teresa Sacchetta cita ranking do IMD e TIC Saúde, que mostra só 18% dos estabelecimentos usando IA no país.",
       "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/inovacao-farmaceutica-pesquisa-acesso-desafios-novo-mapa/"
+      "link": "https://futurodasaude.com.br/saude-historia-grandes-tecnologias-teresa-sacchetta/"
     },
     {
-      "titulo": "Siemens Healthineers leva ao RSNA tomógrafo de contagem de fótons mais acessível",
-      "resumo": "Naeotom Alpha.Pure usa fonte única e reconstrução por aprendizado profundo; sistemas da empresa já examinaram mais de 5 milhões de pacientes.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/01/12/2026/siemens-healthineers-amplia-acesso-a-tomografia-computadorizada-por-contagem-de-fotons/"
+      "titulo": "USP e governo federal debatem oportunidades e riscos da IA no SUS",
+      "resumo": "Webinário de 2 de dezembro partiu da TIC Saúde: IA chega a 31% dos estabelecimentos com mais de 50 leitos.",
+      "veiculo": "Ministério da Gestão e da Inovação",
+      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-vai-discutir-oportunidades-e-desafios-da-inteligencia-artificial-no-sus"
     },
     {
-      "titulo": "Parcerias entre Brasil e Dinamarca avançam em saúde, regulação e IA em radiologia",
-      "resumo": "Artigo cita cooperação entre Anvisa e agência dinamarquesa até 2028 e IA da Radiobotics com One Laudos para detectar fraturas.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/01/12/2026/saude-e-inovacao-aproximam-brasil-e-dinamarca/"
-    },
-    {
-      "titulo": "Falta de respeito já pesa tanto quanto o burnout na decisão de médicos trocarem de emprego",
-      "resumo": "Pesquisa da Bain com 400 médicos americanos mostra satisfação no menor nível desde 2017; um em cada quatro avalia mudar.",
-      "veiculo": "Chief Healthcare Executive",
-      "link": "https://chiefhealthcareexecutive.com/view/physicians-now-cite-a-lack-of-respect-as-often-as-burnout-when-weighing-a-job-change-bain-survey-finds"
+      "titulo": "IA na saúde deve servir para acelerar consultas ou para melhorar o cuidado, questiona artigo",
+      "resumo": "Autores da Texas A&M e da Henry Ford Health propõem cinco salvaguardas na Mayo Clinic Proceedings, incluindo supervisão humana.",
+      "veiculo": "Texas A&M Today",
+      "link": "https://stories.tamu.edu/news/2026/12/02/ai-can-make-healthcare-more-efficient-but-should-it/"
     }
   ]
 }
