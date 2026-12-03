@@ -1,43 +1,37 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-02",
-  "geradoEm": "2026-12-02T08:20:42-03:00",
+  "data": "2026-12-03",
+  "geradoEm": "2026-12-03T08:09:11-03:00",
   "itens": [
     {
-      "titulo": "Pesquisadores de Stanford propõem taxonomia comum para avaliar IA médica",
-      "resumo": "Nigam Shah e coautor contam ao menos 700 novos benchmarks de IA médica em 2026 e defendem um consórcio no modelo da Gene Ontology.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/"
+      "titulo": "Gasto com IA na saúde dos EUA dobra e chega a US$ 3,7 bilhões",
+      "resumo": "Relatório da Menlo com 550 executivos mostra copilotos clínicos crescendo cinco vezes, para US$ 550 milhões; prestadores somam 77% do gasto.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/874752/"
     },
     {
-      "titulo": "Regulação da IA generativa em radiologia segue em aberto na FDA",
-      "resumo": "No RSNA, dirigentes da FDA foram questionados; radiologia responde por 76% dos 1.614 dispositivos com IA autorizados pela agência.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
-    },
-    {
-      "titulo": "FDA libera duas ferramentas de IA da Qure.ai para tomografia de tórax",
-      "resumo": "Produtos com 510(k) avaliam nódulos pulmonares e cálcio nas artérias coronárias em exames de TC de tórax.",
-      "veiculo": "Radiology Business",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans"
-    },
-    {
-      "titulo": "Oura compra a Counsel Health por US$ 625 milhões e entra na atenção primária com IA",
-      "resumo": "Counsel combina chat de IA com acesso a médicos; fabricante do anel tem mais de 6 milhões de membros.",
+      "titulo": "Isomorphic Labs, do Google, capta US$ 5 bilhões para levar remédios desenhados por IA a ensaios",
+      "resumo": "Série C liderada por Greenoaks e Sequoia vem seis meses após rodada de US$ 2,1 bilhões e financia computação e P&D.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/oura-acquire-counsel-health-625m"
+      "link": "https://www.mobihealthnews.com/news/isomorphic-labs-raises-5b-ai-drug-discovery"
     },
     {
-      "titulo": "CVS Health, Cigna, Abridge e Ambience testam agentes de IA da OpenAI que operam o computador",
-      "resumo": "Agentes fazem encaminhamentos e autorizações prévias; OpenAI diz que 99% de 325 tarefas revisadas foram seguras, em avaliação própria.",
+      "titulo": "ChatGPT Health chega ao Android e ao app de desktop nos EUA",
+      "resumo": "No Android, o recurso lê dados do Health Connect; liberação é gradual e restrita a usuários americanos por enquanto.",
+      "veiculo": "Android Headlines",
+      "link": "https://androidheadlines.com/2026/11/chatgpt-health-android-health-connect-rollout.html"
+    },
+    {
+      "titulo": "Waystar leva IA de faturamento ao Gemini do Google e Oracle lança agentes para ensaios clínicos",
+      "resumo": "Integração via MCP permite que agentes do Gemini executem ações de ciclo de receita; agentes da Oracle começam com adotantes iniciais.",
       "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth26-cvs-health-cigna-and-ambience-collaborating-openai-test-computer-use"
+      "link": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai"
     },
     {
-      "titulo": "Universidade de Auckland testa coach de IA para diabetes tipo 2",
-      "resumo": "Piloto com 10 pacientes compara o DiNa ao mySugr; autores frisam que é ferramenta de educação, sem prova de benefício clínico.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://mobihealthnews.com/news/anz/university-auckland-puts-ai-diabetes-coach-trial"
+      "titulo": "Spectral AI inicia estudo nos EUA sobre triagem e desfechos com o sistema DeepView",
+      "resumo": "Estudo do sistema de imagem com IA para avaliar feridas começa na semana de 14 de dezembro, segundo comunicado da empresa.",
+      "veiculo": "GlobeNewswire",
+      "link": "https://globenewswire.com/news-release/2026/12/01/3412898/0/en/spectral-ai-to-commence-u-s-triage-and-treatment-outcomes-study-of-deepview-ai-system.html"
     }
   ]
 }
