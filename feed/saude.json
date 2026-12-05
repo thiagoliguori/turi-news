@@ -1,73 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-03",
-  "geradoEm": "2026-12-03T09:20:38-03:00",
+  "data": "2026-12-05",
+  "geradoEm": "2026-12-05T11:06:51-03:00",
   "itens": [
     {
-      "titulo": "Porto Saúde recebe US$ 80 milhões do IFC (Banco Mundial) e mira aquisições",
-      "resumo": "IFC, braço do Banco Mundial, aporta US$ 80 mi na Porto Saúde (3,5%); metade vai para aquisições.",
-      "veiculo": "Bloomberg Línea",
-      "link": "https://www.bloomberglinea.com.br/negocios/com-ifc-como-socio-porto-saude-tera-us-40-milhoes-para-ma-diz-diretor/"
+      "titulo": "Ministério da Saúde firma acordo com a ImpulsoGov para usar dados e IA na comunicação do SUS",
+      "resumo": "Acordo de cinco anos, sem repasse de recursos, usa dados e IA para direcionar mensagens do SUS a gestantes e outros públicos.",
+      "veiculo": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
     },
     {
-      "titulo": "Rivio atrai ex-CTO da Wildlife e passa de R$ 1 bilhão de valuation",
-      "resumo": "Rivio, de IA para faturamento hospitalar, atrai ex-CTO da Wildlife e passa de R$ 1 bi de valuation.",
-      "veiculo": "Bloomberg Línea",
-      "link": "https://www.bloomberglinea.com.br/startups/rivio-atrai-ex-cto-da-wildlife-como-socio-para-escalar-agentes-de-ia-em-hospitais/"
+      "titulo": "MCTI investe R$ 120 milhões em pesquisas clínicas e tecnologias para o SUS",
+      "resumo": "Recursos da Finep apoiam pesquisa clínica no SUS; uma das linhas destina R$ 20 milhões a ferramentas de IA.",
+      "veiculo": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimento-de-tecnologias-inovadoras-para-o-sus"
     },
     {
-      "titulo": "Charcot (Voa Health): uso do assistente de IA médica dobra em um trimestre",
-      "resumo": "Charcot, assistente de IA da Voa Health, dobra uso em um trimestre; adoção entre médicos ativos sobe a 62%.",
-      "veiculo": "Startupi",
-      "link": "https://startupi.com.br/inteligencia-artificial-charcot-avanca-na-voa-health-e-expande-adocao-em-rotinas-medicas/"
+      "titulo": "Controle social debate agenda e desafios do SUS com o Ministério da Saúde",
+      "resumo": "Conselho Nacional de Saúde discute transição do SUS, envelhecimento da população e queda da natalidade com o ministério.",
+      "veiculo": "Conselho Nacional de Saúde",
+      "link": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/dezembro/liderancas-do-controle-social-debatem-agenda-e-desafios-para-o-sus"
     },
     {
-      "titulo": "Anvisa aprova a primeira caneta de semaglutida sintética do Brasil",
-      "resumo": "Anvisa aprova o Moduclick, primeira semaglutida sintética do Brasil, para peso e diabetes tipo 2.",
-      "veiculo": "CBN Caruaru",
-      "link": "https://cbncaruaru.com/2026/12/02/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica/"
+      "titulo": "Healthtech que usa IA para evitar glosas em clínicas abre primeira rodada de investimento",
+      "resumo": "Skedia, que já acompanhou R$ 130 milhões em atendimentos de clínicas, busca primeira captação para acelerar engenharia e IA.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/"
     },
     {
-      "titulo": "ANS abre consultas públicas para a sociedade avaliar seus serviços",
-      "resumo": "ANS abre quatro consultas públicas, até 18/12, para operadoras, prestadores e cidadãos avaliarem seus serviços.",
-      "veiculo": "Revista Apólice",
-      "link": "https://revistaapolice.com.br/2026/12/ans-abre-consultas-para-avaliacao-de-servicos-publicos/"
+      "titulo": "Brasil fica em 65º lugar em adoção de IA entre 70 economias",
+      "resumo": "Artigo de Teresa Sacchetta usa ranking do IMD e FDC para defender que a IA na saúde exige mudar processos, não só ferramentas.",
+      "veiculo": "Futuro da Saúde",
+      "link": "https://futurodasaude.com.br/saude-historia-grandes-tecnologias-teresa-sacchetta/"
     },
     {
-      "titulo": "Startups brasileiras de IA captam US$ 449 milhões em 2026",
-      "resumo": "Startups brasileiras de IA captam US$ 449 mi em 2026, alta de 58%; 94% vão para empresas AI-Native.",
-      "veiculo": "Exame",
-      "link": "https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/"
-    },
-    {
-      "titulo": "OMS e Iarc: 37,8% dos casos de câncer no mundo são evitáveis",
-      "resumo": "OMS e Iarc: 37,8% dos casos de câncer de 2022 foram evitáveis; tabagismo responde por 15,1%.",
-      "veiculo": "Exame (Nature Medicine)",
-      "link": "https://exame.com/ciencia/dois-habitos-estao-ligados-a-quase-metade-dos-casos-evitaveis-de-cancer-no-mundo-veja-quais/"
-    },
-    {
-      "titulo": "Maior estudo de cirurgia robótica no joelho mostra o limite da tecnologia",
-      "resumo": "Maior estudo de cirurgia robótica no joelho (Lancet) mostra mais precisão, mas sem ganho em dor ou recuperação.",
-      "veiculo": "Exame (The Lancet)",
-      "link": "https://exame.com/ciencia/cirurgia-robotica-no-joelho-vale-a-pena-maior-estudo-revela-limite-da-tecnologia/"
-    },
-    {
-      "titulo": "Nanorrobôs do Caltech levam quimioterapia direto ao cérebro",
-      "resumo": "Caltech cria nanorrobôs que levam quimioterapia ao cérebro e prolongam sobrevida em camundongos com glioblastoma.",
-      "veiculo": "Exame (Science Robotics)",
-      "link": "https://exame.com/ciencia/cientistas-criam-nanorrobos-que-levam-remedios-contra-o-cancer-diretamente-ao-cerebro/"
-    },
-    {
-      "titulo": "Novo composto queima gordura mesmo com dieta ruim, em testes com animais",
-      "resumo": "Composto CPACC reduz ganho de peso em camundongos mesmo com dieta ruim; ainda sem testes em humanos.",
-      "veiculo": "Exame",
-      "link": "https://exame.com/ciencia/alem-das-canetas-emagrecedoras-novo-medicamento-estimula-queima-de-gordura-mesmo-com-dieta-calorica/"
-    },
-    {
-      "titulo": "Sildenafil, princípio ativo do Viagra, pode limitar metástases",
-      "resumo": "Sildenafil, do Viagra, pode limitar metástases segundo o Weizmann; dados observacionais, sem prova de causa.",
-      "veiculo": "Exame (Cancer Research)",
-      "link": "https://exame.com/ciencia/viagra-contra-o-cancer-cientistas-descobrem-mecanismo-que-pode-limitar-metastases/"
+      "titulo": "Depois de três décadas de prontuário eletrônico, a IA chega para dentro dele",
+      "resumo": "Análise cita estudo da Health Affairs: 77% dos hospitais americanos já usam IA generativa, e o próximo passo é integrá-la ao prontuário.",
+      "veiculo": "TI Inside",
+      "link": "https://tiinside.com.br/03/12/2026/depois-de-tres-decadas-de-prontuario-eletronico-a-ia-chega-onde-deveria-estar-dentro-dele/"
     }
   ]
 }
