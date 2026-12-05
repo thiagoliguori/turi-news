@@ -1,37 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-03",
-  "geradoEm": "2026-12-03T08:09:11-03:00",
+  "data": "2026-12-05",
+  "geradoEm": "2026-12-05T11:06:55-03:00",
   "itens": [
     {
-      "titulo": "Gasto com IA na saúde dos EUA dobra e chega a US$ 3,7 bilhões",
-      "resumo": "Relatório da Menlo com 550 executivos mostra copilotos clínicos crescendo cinco vezes, para US$ 550 milhões; prestadores somam 77% do gasto.",
+      "titulo": "OpenEvidence libera integração gratuita ao prontuário para hospitais dos EUA",
+      "resumo": "Portal de autoatendimento permite que qualquer hospital americano integre o apoio à decisão clínica ao EHR sem taxa de licença.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/874752/"
+      "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/"
     },
     {
-      "titulo": "Isomorphic Labs, do Google, capta US$ 5 bilhões para levar remédios desenhados por IA a ensaios",
-      "resumo": "Série C liderada por Greenoaks e Sequoia vem seis meses após rodada de US$ 2,1 bilhões e financia computação e P&D.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/isomorphic-labs-raises-5b-ai-drug-discovery"
+      "titulo": "Google lança MedGemma 2, modelo aberto para ferramentas clínicas",
+      "resumo": "Novo modelo aberto consulta prontuários, lê literatura médica e estima escores de risco para desenvolvedores de ferramentas clínicas.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
     },
     {
-      "titulo": "ChatGPT Health chega ao Android e ao app de desktop nos EUA",
-      "resumo": "No Android, o recurso lê dados do Health Connect; liberação é gradual e restrita a usuários americanos por enquanto.",
-      "veiculo": "Android Headlines",
-      "link": "https://androidheadlines.com/2026/11/chatgpt-health-android-health-connect-rollout.html"
+      "titulo": "Epic vai permitir que agentes de IA externos acessem dados do prontuário",
+      "resumo": "Via protocolo MCP, agentes autorizados de outras empresas poderão consultar o EHR da Epic até o primeiro trimestre de 2027.",
+      "veiculo": "Becker's Hospital Review",
+      "link": "https://beckershospitalreview.com/healthcare-information-technology/ehrs/epic-to-let-outside-ai-agents-pull-ehr-data"
     },
     {
-      "titulo": "Waystar leva IA de faturamento ao Gemini do Google e Oracle lança agentes para ensaios clínicos",
-      "resumo": "Integração via MCP permite que agentes do Gemini executem ações de ciclo de receita; agentes da Oracle começam com adotantes iniciais.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai"
+      "titulo": "Duke Cancer Institute leva agente de voz com IA à linha de triagem de enfermagem",
+      "resumo": "No piloto, ligações que precisavam de enfermeira caíram de 75% para 26%; agente será expandido às oito unidades da Carolina do Norte.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
     },
     {
-      "titulo": "Spectral AI inicia estudo nos EUA sobre triagem e desfechos com o sistema DeepView",
-      "resumo": "Estudo do sistema de imagem com IA para avaliar feridas começa na semana de 14 de dezembro, segundo comunicado da empresa.",
-      "veiculo": "GlobeNewswire",
-      "link": "https://globenewswire.com/news-release/2026/12/01/3412898/0/en/spectral-ai-to-commence-u-s-triage-and-treatment-outcomes-study-of-deepview-ai-system.html"
+      "titulo": "Roger Healthcare capta US$ 30 milhões para IA de atendimento domiciliar",
+      "resumo": "Série A liderada pela M13 financia plataforma que documenta visitas domiciliares e já processou mais de 4 milhões de atendimentos.",
+      "veiculo": "Home Health Care News",
+      "link": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/"
+    },
+    {
+      "titulo": "A medicina está pronta para a IA agêntica?",
+      "resumo": "Balanço de 2026 da Nature Medicine discute agentes autônomos entrando nos hospitais e as lacunas de supervisão e responsabilidade.",
+      "veiculo": "Nature Medicine",
+      "link": "https://www.nature.com/articles/s41591-026-04795-8"
     }
   ]
 }
