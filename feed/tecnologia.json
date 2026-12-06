@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-05",
-  "geradoEm": "2026-12-05T11:06:55-03:00",
+  "data": "2026-12-06",
+  "geradoEm": "2026-12-06T08:09:40-03:00",
   "itens": [
     {
-      "titulo": "OpenEvidence libera integração gratuita ao prontuário para hospitais dos EUA",
-      "resumo": "Portal de autoatendimento permite que qualquer hospital americano integre o apoio à decisão clínica ao EHR sem taxa de licença.",
+      "titulo": "Uso de IA generativa nos hospitais americanos dispara, mostram dados",
+      "resumo": "Escribas de IA e ferramentas de faturamento puxam a adoção acelerada de IA generativa pelos hospitais dos EUA.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/"
+    },
+    {
+      "titulo": "Humana e Ochsner testam IA para autorização prévia",
+      "resumo": "IA no Epic da Ochsner monta o pedido e a da Cohere Health confere a cobertura; expansão prevista para o 1º trimestre de 2027.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/"
+      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
     },
     {
-      "titulo": "Google lança MedGemma 2, modelo aberto para ferramentas clínicas",
-      "resumo": "Novo modelo aberto consulta prontuários, lê literatura médica e estima escores de risco para desenvolvedores de ferramentas clínicas.",
+      "titulo": "Benchmarks de IA médica viraram bagunça, dizem pesquisadores de Stanford",
+      "resumo": "Com mais de 700 benchmarks lançados só em 2026, autores do MedHELM propõem uma taxonomia comum de 121 tarefas clínicas.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/"
+    },
+    {
+      "titulo": "CEO da CHAI defende sandboxes estaduais para gerar evidência sobre IA em saúde",
+      "resumo": "Brian Anderson diz que falta prova de que as ferramentas funcionam, sobretudo agentes; Utah e Texas já testam sandboxes regulatórios.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
+      "link": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/"
     },
     {
-      "titulo": "Epic vai permitir que agentes de IA externos acessem dados do prontuário",
-      "resumo": "Via protocolo MCP, agentes autorizados de outras empresas poderão consultar o EHR da Epic até o primeiro trimestre de 2027.",
-      "veiculo": "Becker's Hospital Review",
-      "link": "https://beckershospitalreview.com/healthcare-information-technology/ehrs/epic-to-let-outside-ai-agents-pull-ehr-data"
+      "titulo": "Hospitais rurais do Alasca apostam em IA para acelerar o atendimento ao AVC",
+      "resumo": "Software RapidAI chega a 21 hospitais do estado; laboratórios de hemodinâmica iniciaram o procedimento cerca de 30% mais rápido.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
     },
     {
-      "titulo": "Duke Cancer Institute leva agente de voz com IA à linha de triagem de enfermagem",
-      "resumo": "No piloto, ligações que precisavam de enfermeira caíram de 75% para 26%; agente será expandido às oito unidades da Carolina do Norte.",
+      "titulo": "IA paralela sem controle já provoca vazamentos em empresas de saúde",
+      "resumo": "Pesquisa da DNSFilter: 70% têm política de IA, mas só 40% a aplicam, e 27% confirmam conexões de IA não autorizadas.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
-    },
-    {
-      "titulo": "Roger Healthcare capta US$ 30 milhões para IA de atendimento domiciliar",
-      "resumo": "Série A liderada pela M13 financia plataforma que documenta visitas domiciliares e já processou mais de 4 milhões de atendimentos.",
-      "veiculo": "Home Health Care News",
-      "link": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/"
-    },
-    {
-      "titulo": "A medicina está pronta para a IA agêntica?",
-      "resumo": "Balanço de 2026 da Nature Medicine discute agentes autônomos entrando nos hospitais e as lacunas de supervisão e responsabilidade.",
-      "veiculo": "Nature Medicine",
-      "link": "https://www.nature.com/articles/s41591-026-04795-8"
+      "link": "https://www.healthcaredive.com/news/healthcare-ai-cybersecurity-monitoring/875171/"
     }
   ]
 }
