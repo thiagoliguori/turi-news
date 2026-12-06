@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-05",
-  "geradoEm": "2026-12-05T11:06:51-03:00",
+  "data": "2026-12-06",
+  "geradoEm": "2026-12-06T08:09:35-03:00",
   "itens": [
     {
-      "titulo": "Ministério da Saúde firma acordo com a ImpulsoGov para usar dados e IA na comunicação do SUS",
-      "resumo": "Acordo de cinco anos, sem repasse de recursos, usa dados e IA para direcionar mensagens do SUS a gestantes e outros públicos.",
-      "veiculo": "Agência Gov",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
-    },
-    {
-      "titulo": "MCTI investe R$ 120 milhões em pesquisas clínicas e tecnologias para o SUS",
-      "resumo": "Recursos da Finep apoiam pesquisa clínica no SUS; uma das linhas destina R$ 20 milhões a ferramentas de IA.",
-      "veiculo": "Agência Gov",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimento-de-tecnologias-inovadoras-para-o-sus"
-    },
-    {
-      "titulo": "Controle social debate agenda e desafios do SUS com o Ministério da Saúde",
-      "resumo": "Conselho Nacional de Saúde discute transição do SUS, envelhecimento da população e queda da natalidade com o ministério.",
-      "veiculo": "Conselho Nacional de Saúde",
-      "link": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/dezembro/liderancas-do-controle-social-debatem-agenda-e-desafios-para-o-sus"
-    },
-    {
-      "titulo": "Healthtech que usa IA para evitar glosas em clínicas abre primeira rodada de investimento",
-      "resumo": "Skedia, que já acompanhou R$ 130 milhões em atendimentos de clínicas, busca primeira captação para acelerar engenharia e IA.",
+      "titulo": "IA no pronto-socorro do Hospital São Camilo acompanha 2 mil atendimentos em seis meses",
+      "resumo": "Com a IA, 30 médicos fizeram consultas em mediana abaixo de 7 minutos, contra referência de 13, e prontuários mais completos.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/"
+      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
     },
     {
-      "titulo": "Brasil fica em 65º lugar em adoção de IA entre 70 economias",
-      "resumo": "Artigo de Teresa Sacchetta usa ranking do IMD e FDC para defender que a IA na saúde exige mudar processos, não só ferramentas.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/saude-historia-grandes-tecnologias-teresa-sacchetta/"
+      "titulo": "Hackathon SUS premia startups com projetos para o cuidado oncológico",
+      "resumo": "Entre 142 propostas de 23 estados, venceram um biossensor, um teste genético e uma IA para metástase peritoneal; nova edição em 2027.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/hackathon-sus-anuncia-startups-vencedoras-com-projetos-voltados-ao-cuidado-oncologico"
     },
     {
-      "titulo": "Depois de três décadas de prontuário eletrônico, a IA chega para dentro dele",
-      "resumo": "Análise cita estudo da Health Affairs: 77% dos hospitais americanos já usam IA generativa, e o próximo passo é integrá-la ao prontuário.",
-      "veiculo": "TI Inside",
-      "link": "https://tiinside.com.br/03/12/2026/depois-de-tres-decadas-de-prontuario-eletronico-a-ia-chega-onde-deveria-estar-dentro-dele/"
+      "titulo": "Entidades alertam para votação relâmpago do PL dos dados do SUS",
+      "resumo": "Coalizão Direitos na Rede teme pedido de urgência para o PL 5.875/2013, que cria a rede nacional de dados em saúde.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/02/12/2026/entidades-alertam-para-risco-de-votacao-relampago-do-pl-dos-dados-do-sus/"
+    },
+    {
+      "titulo": "Consultas de saúde digital passam de 3,7 milhões no primeiro semestre de 2026",
+      "resumo": "Pesquisa da SDB com a Serasa Experian mostra alta de 21,6% em um ano; vídeo já responde por 74% das consultas.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "titulo": "Mais Médicos Especialistas supera meta e chega a 2.036 contratos no SUS",
+      "resumo": "Especialistas atuam em 730 unidades de 425 municípios; 61% das vagas estão no Nordeste.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos"
+    },
+    {
+      "titulo": "Dinamarca integra dados e IA na saúde e serve de referência para o Brasil",
+      "resumo": "No país, 99% das receitas e 97% dos encaminhamentos são digitais; cooperação com o Brasil está na terceira fase, até 2028.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/04/12/2026/dinamarca-aposta-na-integracao-de-dados-e-ia-para-transformar-a-saude-e-inspirar-o-brasil/"
     }
   ]
 }
