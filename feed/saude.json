@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-06",
-  "geradoEm": "2026-12-06T08:09:35-03:00",
+  "data": "2026-12-07",
+  "geradoEm": "2026-12-07T08:08:44-03:00",
   "itens": [
     {
-      "titulo": "IA no pronto-socorro do Hospital São Camilo acompanha 2 mil atendimentos em seis meses",
-      "resumo": "Com a IA, 30 médicos fizeram consultas em mediana abaixo de 7 minutos, contra referência de 13, e prontuários mais completos.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
-    },
-    {
-      "titulo": "Hackathon SUS premia startups com projetos para o cuidado oncológico",
-      "resumo": "Entre 142 propostas de 23 estados, venceram um biossensor, um teste genético e uma IA para metástase peritoneal; nova edição em 2027.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/hackathon-sus-anuncia-startups-vencedoras-com-projetos-voltados-ao-cuidado-oncologico"
-    },
-    {
-      "titulo": "Entidades alertam para votação relâmpago do PL dos dados do SUS",
-      "resumo": "Coalizão Direitos na Rede teme pedido de urgência para o PL 5.875/2013, que cria a rede nacional de dados em saúde.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/02/12/2026/entidades-alertam-para-risco-de-votacao-relampago-do-pl-dos-dados-do-sus/"
-    },
-    {
-      "titulo": "Consultas de saúde digital passam de 3,7 milhões no primeiro semestre de 2026",
-      "resumo": "Pesquisa da SDB com a Serasa Experian mostra alta de 21,6% em um ano; vídeo já responde por 74% das consultas.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
-    },
-    {
-      "titulo": "Mais Médicos Especialistas supera meta e chega a 2.036 contratos no SUS",
-      "resumo": "Especialistas atuam em 730 unidades de 425 municípios; 61% das vagas estão no Nordeste.",
+      "titulo": "Meu SUS Digital vai permitir compartilhar o histórico de saúde por QR Code",
+      "resumo": "Resumo IPS Brasil terá QR Code com senha e validade de 72 horas; rede nacional de dados já soma 6 bilhões de registros.",
       "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos"
+      "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/meu-sus-digital-permitira-compartilhar-historico-de-saude-por-qr-code"
     },
     {
-      "titulo": "Dinamarca integra dados e IA na saúde e serve de referência para o Brasil",
-      "resumo": "No país, 99% das receitas e 97% dos encaminhamentos são digitais; cooperação com o Brasil está na terceira fase, até 2028.",
+      "titulo": "Ministério da Saúde e ImpulsoGov firmam acordo para usar dados e IA na comunicação com usuários do SUS",
+      "resumo": "Cooperação de cinco anos, sem repasse de recursos, com dados anonimizados e processados no Brasil; uso comercial é vedado.",
+      "veiculo": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
+    },
+    {
+      "titulo": "Aids recua no Brasil com queda em infecções, casos e mortes",
+      "resumo": "Boletim de 2025 mostra mortalidade de 3,4 por 100 mil habitantes, contra 3,7 no ano anterior; meta é eliminar a aids até 2030.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes"
+    },
+    {
+      "titulo": "Mestrado vai formar profissionais do SUS em modelos de decisão em saúde na Amazônia Legal",
+      "resumo": "Curso da UFPB no projeto SABIA-SUS oferece 30 vagas em formato híbrido; inscrições vão até 11 de janeiro de 2027.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
+    },
+    {
+      "titulo": "Grupo Santa Joana lança plataforma digital gratuita para a jornada da maternidade",
+      "resumo": "Plataforma reúne mais de mil conteúdos e ferramentas para acompanhar mulheres da gestação ao pós-parto.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/04/12/2026/dinamarca-aposta-na-integracao-de-dados-e-ia-para-transformar-a-saude-e-inspirar-o-brasil/"
+      "link": "https://saudedigitalnews.com.br/03/12/2026/grupo-santa-joana-lanca-plataforma-digital-gratuita-com-mais-de-mil-conteudos-e-ferramentas-para-acompanhar-mulheres-em-toda-a-jornada-da-maternidade/"
+    },
+    {
+      "titulo": "IA na saúde: transformar dados em decisões sem desumanizar o cuidado",
+      "resumo": "Diretor da HealthBit discute IA na saúde corporativa diante de 546 mil afastamentos por transtornos mentais em 2025.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
     }
   ]
 }
