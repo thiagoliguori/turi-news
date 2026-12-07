@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-06",
-  "geradoEm": "2026-12-06T08:09:40-03:00",
+  "data": "2026-12-07",
+  "geradoEm": "2026-12-07T08:08:50-03:00",
   "itens": [
     {
-      "titulo": "Uso de IA generativa nos hospitais americanos dispara, mostram dados",
-      "resumo": "Escribas de IA e ferramentas de faturamento puxam a adoção acelerada de IA generativa pelos hospitais dos EUA.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/"
-    },
-    {
-      "titulo": "Humana e Ochsner testam IA para autorização prévia",
-      "resumo": "IA no Epic da Ochsner monta o pedido e a da Cohere Health confere a cobertura; expansão prevista para o 1º trimestre de 2027.",
+      "titulo": "OpenEvidence libera integração gratuita ao prontuário para hospitais dos EUA",
+      "resumo": "Versão Enterprise funciona com qualquer prontuário eletrônico, sem licença nem taxa de integração; ferramenta já soma mais de 700 mil usuários mensais.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
+      "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/"
     },
     {
-      "titulo": "Benchmarks de IA médica viraram bagunça, dizem pesquisadores de Stanford",
-      "resumo": "Com mais de 700 benchmarks lançados só em 2026, autores do MedHELM propõem uma taxonomia comum de 121 tarefas clínicas.",
+      "titulo": "Regulação da IA generativa em radiologia segue em aberto no FDA",
+      "resumo": "No RSNA, dirigentes do FDA admitiram incerteza; 76% dos 1.614 dispositivos com IA autorizados são de radiologia.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/"
+      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
     },
     {
-      "titulo": "CEO da CHAI defende sandboxes estaduais para gerar evidência sobre IA em saúde",
-      "resumo": "Brian Anderson diz que falta prova de que as ferramentas funcionam, sobretudo agentes; Utah e Texas já testam sandboxes regulatórios.",
+      "titulo": "Responsabilidade legal será o grande tema da IA em 2027, diz CEO da AMA",
+      "resumo": "John Whyte afirma que desenvolvedores tentam transferir o risco aos médicos e que quem não usar IA será substituído por quem usa.",
+      "veiculo": "Chief Healthcare Executive",
+      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
+    },
+    {
+      "titulo": "Duke Cancer Institute amplia agente de voz com IA na triagem de enfermagem",
+      "resumo": "No piloto com a Ellipsis Health, as ligações encaminhadas direto às enfermeiras caíram de 75% para 26%.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/"
+      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
     },
     {
-      "titulo": "Hospitais rurais do Alasca apostam em IA para acelerar o atendimento ao AVC",
-      "resumo": "Software RapidAI chega a 21 hospitais do estado; laboratórios de hemodinâmica iniciaram o procedimento cerca de 30% mais rápido.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
+      "titulo": "Policlínicas de Singapura testam app de IA para câncer de pele na atenção primária",
+      "resumo": "Ferramenta no celular ajuda clínicos gerais a sinalizar lesões suspeitas; resultados das avaliações saem em 2027.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/asia/nhg-polyclinics-tests-skin-cancer-ai-app"
     },
     {
-      "titulo": "IA paralela sem controle já provoca vazamentos em empresas de saúde",
-      "resumo": "Pesquisa da DNSFilter: 70% têm política de IA, mas só 40% a aplicam, e 27% confirmam conexões de IA não autorizadas.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/healthcare-ai-cybersecurity-monitoring/875171/"
+      "titulo": "Universidade de Auckland testa coach de IA para pessoas com diabetes",
+      "resumo": "Ensaio clínico na Nova Zelândia avalia um assistente de IA para apoiar o autocuidado no diabetes.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/anz/university-auckland-puts-ai-diabetes-coach-trial"
     }
   ]
 }
