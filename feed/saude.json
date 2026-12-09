@@ -1,43 +1,37 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-07",
-  "geradoEm": "2026-12-07T08:08:44-03:00",
+  "data": "2026-12-09",
+  "geradoEm": "2026-12-09T11:55:10-03:00",
   "itens": [
     {
-      "titulo": "Meu SUS Digital vai permitir compartilhar o histórico de saúde por QR Code",
-      "resumo": "Resumo IPS Brasil terá QR Code com senha e validade de 72 horas; rede nacional de dados já soma 6 bilhões de registros.",
-      "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/meu-sus-digital-permitira-compartilhar-historico-de-saude-por-qr-code"
+      "titulo": "PL dos dados do SUS avança na Câmara e entidades alertam para votação sem debate",
+      "resumo": "Comissão de Saúde aprovou marco da saúde digital e da RNDS; Coalizão Direitos na Rede vê brechas para exploração comercial dos dados.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/02/12/2026/entidades-alertam-para-risco-de-votacao-relampago-do-pl-dos-dados-do-sus/"
     },
     {
-      "titulo": "Ministério da Saúde e ImpulsoGov firmam acordo para usar dados e IA na comunicação com usuários do SUS",
-      "resumo": "Cooperação de cinco anos, sem repasse de recursos, com dados anonimizados e processados no Brasil; uso comercial é vedado.",
+      "titulo": "Consultas de saúde digital passam de 3,7 milhões no primeiro semestre de 2026",
+      "resumo": "Painel da SDB com a Serasa Experian mostra alta de 21,6% e crescimento de 30,6% nos atendimentos pagos pelo SUS.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "titulo": "IA no pronto-socorro do Hospital São Camilo apoiou 2 mil atendimentos em seis meses",
+      "resumo": "Plataforma brasileira IntelliDoctor.ai transcreve a consulta, estrutura a anamnese e sugere hipóteses e CID; a decisão segue com o médico.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    },
+    {
+      "titulo": "Dinamarca usa integração de dados e IA como referência para modernizar o SUS",
+      "resumo": "País tem 99% das prescrições eletrônicas; cooperação com o Brasil, iniciada em 2016, está na terceira fase até 2028.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/04/12/2026/dinamarca-aposta-na-integracao-de-dados-e-ia-para-transformar-a-saude-e-inspirar-o-brasil/"
+    },
+    {
+      "titulo": "Governo anuncia R$ 120 milhões para pesquisa clínica, com R$ 20 milhões para IA",
+      "resumo": "Recursos geridos pela Finep buscam acelerar novos tratamentos para o SUS; parte vai para soluções de inteligência artificial.",
       "veiculo": "Agência Gov",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-saude-firma-acordo-com-a-impulsogov-para-ampliar-uso-de-dados-e-inteligencia-artificial-na-comunicacao-com-usuarios-do-sus"
-    },
-    {
-      "titulo": "Aids recua no Brasil com queda em infecções, casos e mortes",
-      "resumo": "Boletim de 2025 mostra mortalidade de 3,4 por 100 mil habitantes, contra 3,7 no ano anterior; meta é eliminar a aids até 2030.",
-      "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes"
-    },
-    {
-      "titulo": "Mestrado vai formar profissionais do SUS em modelos de decisão em saúde na Amazônia Legal",
-      "resumo": "Curso da UFPB no projeto SABIA-SUS oferece 30 vagas em formato híbrido; inscrições vão até 11 de janeiro de 2027.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
-    },
-    {
-      "titulo": "Grupo Santa Joana lança plataforma digital gratuita para a jornada da maternidade",
-      "resumo": "Plataforma reúne mais de mil conteúdos e ferramentas para acompanhar mulheres da gestação ao pós-parto.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/03/12/2026/grupo-santa-joana-lanca-plataforma-digital-gratuita-com-mais-de-mil-conteudos-e-ferramentas-para-acompanhar-mulheres-em-toda-a-jornada-da-maternidade/"
-    },
-    {
-      "titulo": "IA na saúde: transformar dados em decisões sem desumanizar o cuidado",
-      "resumo": "Diretor da HealthBit discute IA na saúde corporativa diante de 546 mil afastamentos por transtornos mentais em 2025.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-do-brasil-anuncia-r-120-milhoes-para-ampliar-pesquisas-clinicas-e-acelerar-o-desenvolvimento-de-novos-tratamentos-para-o-sus"
     }
   ]
 }
