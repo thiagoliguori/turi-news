@@ -1,37 +1,37 @@
 {
   "fonte": "A saúde em News",
   "data": "2026-12-09",
-  "geradoEm": "2026-12-09T11:55:10-03:00",
+  "geradoEm": "2026-12-09T11:58:51-03:00",
   "itens": [
     {
-      "titulo": "PL dos dados do SUS avança na Câmara e entidades alertam para votação sem debate",
-      "resumo": "Comissão de Saúde aprovou marco da saúde digital e da RNDS; Coalizão Direitos na Rede vê brechas para exploração comercial dos dados.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/02/12/2026/entidades-alertam-para-risco-de-votacao-relampago-do-pl-dos-dados-do-sus/"
+      "titulo": "Câmara aprova PL da interoperabilidade de dados em saúde e texto segue para o Senado",
+      "resumo": "PL 5.875/2013 dá base legal à RNDS e obriga troca de dados entre sistemas públicos e privados; Hugo Motta pede prioridade ao Senado.",
+      "veiculo": "Futuro da Saúde",
+      "link": "https://futurodasaude.com.br/camara-aprova-pl-da-interoperabilidade-de-dados-em-saude-texto-segue-para-o-senado/"
     },
     {
-      "titulo": "Consultas de saúde digital passam de 3,7 milhões no primeiro semestre de 2026",
-      "resumo": "Painel da SDB com a Serasa Experian mostra alta de 21,6% e crescimento de 30,6% nos atendimentos pagos pelo SUS.",
+      "titulo": "Healthtech Suridata capta R$ 3 milhões para IA voltada à saúde suplementar",
+      "resumo": "Rodada seed liderada por Triaxis e Crescera financia expansão comercial e novos produtos de IA para operadoras, corretoras e hospitais.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+      "link": "https://saudedigitalnews.com.br/08/12/2026/suridata-capta-r3-milhoes-para-expandir-plataforma-de-inteligencia-de-dados-e-ia-para-o-mercado-de-saude-suplementar/"
     },
     {
-      "titulo": "IA no pronto-socorro do Hospital São Camilo apoiou 2 mil atendimentos em seis meses",
-      "resumo": "Plataforma brasileira IntelliDoctor.ai transcreve a consulta, estrutura a anamnese e sugere hipóteses e CID; a decisão segue com o médico.",
+      "titulo": "Só 18% dos estabelecimentos de saúde usam IA, apesar de 92% terem prontuário eletrônico",
+      "resumo": "Artigo usa dados da TIC Saúde 2025 para discutir barreiras de adoção da IA nas clínicas sob a nova resolução do CFM.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+      "link": "https://saudedigitalnews.com.br/07/12/2026/o-desafio-de-implementar-a-ia-na-rotina-das-clinicas/"
     },
     {
-      "titulo": "Dinamarca usa integração de dados e IA como referência para modernizar o SUS",
-      "resumo": "País tem 99% das prescrições eletrônicas; cooperação com o Brasil, iniciada em 2016, está na terceira fase até 2028.",
+      "titulo": "IA na saúde precisa transformar dados em decisão sem desumanizar o cuidado",
+      "resumo": "Diretor da HealthBit cita 546 mil afastamentos por transtornos mentais em 2025 e sinistralidade acima de 80% nos planos.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/04/12/2026/dinamarca-aposta-na-integracao-de-dados-e-ia-para-transformar-a-saude-e-inspirar-o-brasil/"
+      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
     },
     {
-      "titulo": "Governo anuncia R$ 120 milhões para pesquisa clínica, com R$ 20 milhões para IA",
-      "resumo": "Recursos geridos pela Finep buscam acelerar novos tratamentos para o SUS; parte vai para soluções de inteligência artificial.",
-      "veiculo": "Agência Gov",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-do-brasil-anuncia-r-120-milhoes-para-ampliar-pesquisas-clinicas-e-acelerar-o-desenvolvimento-de-novos-tratamentos-para-o-sus"
+      "titulo": "Decoded HLTH 2026 traz ao Brasil as tendências do maior evento de inovação em saúde",
+      "resumo": "Encontro do Futuro da Saúde, com ISA Saúde e Grupo Fleury, discute desdobramentos no Brasil do HLTH de Las Vegas.",
+      "veiculo": "Futuro da Saúde",
+      "link": "https://futurodasaude.com.br/evento-decoded-hlth-2026/"
     }
   ]
 }
