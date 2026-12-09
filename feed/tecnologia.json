@@ -1,43 +1,49 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-07",
-  "geradoEm": "2026-12-07T08:08:50-03:00",
+  "data": "2026-12-09",
+  "geradoEm": "2026-12-09T11:55:16-03:00",
   "itens": [
     {
-      "titulo": "OpenEvidence libera integração gratuita ao prontuário para hospitais dos EUA",
-      "resumo": "Versão Enterprise funciona com qualquer prontuário eletrônico, sem licença nem taxa de integração; ferramenta já soma mais de 700 mil usuários mensais.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/"
+      "titulo": "Google lança MedGemma 2, modelo aberto de IA para saúde com uso de ferramentas",
+      "resumo": "Baseado no Gemma 4, gera consultas SQL e FHIR ao prontuário e tem versão para celular; Google diz que não é sistema clínico pronto.",
+      "veiculo": "Google",
+      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
     },
     {
-      "titulo": "Regulação da IA generativa em radiologia segue em aberto no FDA",
-      "resumo": "No RSNA, dirigentes do FDA admitiram incerteza; 76% dos 1.614 dispositivos com IA autorizados são de radiologia.",
+      "titulo": "FDA contrata ECRI para monitorar o desempenho real de dispositivos médicos com IA",
+      "resumo": "Sistema de vigilância com hospitais dos EUA vai acompanhar parte dos mais de 1.600 dispositivos com IA autorizados, com relatórios públicos.",
+      "veiculo": "MD+DI",
+      "link": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+    },
+    {
+      "titulo": "Humana e Ochsner testam autorização prévia automatizada com IA",
+      "resumo": "IA no Epic reúne os dados do pedido e a Cohere Health confere com as regras do plano; cerca de 70 procedimentos no piloto.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
+    },
+    {
+      "titulo": "Saúde militar dos EUA relata mais de 400 projetos de IA em seu primeiro relatório anual",
+      "resumo": "Escuta ambiente gerou mais de 700 mil notas clínicas no ano fiscal de 2026, com cerca de 40 mil profissionais com acesso.",
+      "veiculo": "Nextgov",
+      "link": "https://www.nextgov.com/artificial-intelligence/2026/12/defense-health-agency-reports-widespread-ai-adoption/417600/"
+    },
+    {
+      "titulo": "Oura entra em projeto da ARPA-H para criar IA contra insuficiência cardíaca",
+      "resumo": "Fabricante do anel inteligente recebe US$ 2 milhões em programa que busca ferramentas de IA autorizadas pelo FDA.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
     },
     {
-      "titulo": "Responsabilidade legal será o grande tema da IA em 2027, diz CEO da AMA",
-      "resumo": "John Whyte afirma que desenvolvedores tentam transferir o risco aos médicos e que quem não usar IA será substituído por quem usa.",
-      "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
+      "titulo": "Novo chefe de tecnologia do FDA vê a IA como apoio aos especialistas da agência",
+      "resumo": "Em entrevista, Jared Seehafer diz que tecnologia não resolve tudo enquanto o FDA amplia a supervisão de dispositivos com IA.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
     },
     {
-      "titulo": "Duke Cancer Institute amplia agente de voz com IA na triagem de enfermagem",
-      "resumo": "No piloto com a Ellipsis Health, as ligações encaminhadas direto às enfermeiras caíram de 75% para 26%.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
-    },
-    {
-      "titulo": "Policlínicas de Singapura testam app de IA para câncer de pele na atenção primária",
-      "resumo": "Ferramenta no celular ajuda clínicos gerais a sinalizar lesões suspeitas; resultados das avaliações saem em 2027.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/asia/nhg-polyclinics-tests-skin-cancer-ai-app"
-    },
-    {
-      "titulo": "Universidade de Auckland testa coach de IA para pessoas com diabetes",
-      "resumo": "Ensaio clínico na Nova Zelândia avalia um assistente de IA para apoiar o autocuidado no diabetes.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/anz/university-auckland-puts-ai-diabetes-coach-trial"
+      "titulo": "OpenAI, Anthropic, Google e Microsoft vão financiar pesquisa sobre efeitos de chatbots",
+      "resumo": "Laboratórios de IA apoiarão estudos de ciência comportamental sobre como as pessoas usam chatbots, inclusive em saúde.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/"
     }
   ]
 }
