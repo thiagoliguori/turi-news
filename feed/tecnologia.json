@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-09",
-  "geradoEm": "2026-12-09T11:58:57-03:00",
+  "data": "2026-12-10",
+  "geradoEm": "2026-12-10T08:57:48-03:00",
   "itens": [
     {
-      "titulo": "Epic abre o prontuário a agentes de IA de terceiros",
-      "resumo": "Conectores ligam o Epic a agentes externos; servidor MCP começa só com leitura no início de 2027, com escrita prevista depois.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows"
-    },
-    {
-      "titulo": "OpenEvidence oferece de graça sua IA integrada ao prontuário para hospitais e clínicas",
-      "resumo": "Versão corporativa combina evidência médica, dados do paciente e protocolos da instituição, sem taxa de licença nem de integração.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices"
-    },
-    {
-      "titulo": "Uso de IA generativa por hospitais cresce de forma explosiva",
-      "resumo": "Dados mostram que escribas de IA e ferramentas de faturamento lideram a adoção de IA generativa nos hospitais americanos.",
+      "titulo": "Casa Branca, FDA e estados tentam resolver o quebra-cabeça da supervisão de IA na saúde",
+      "resumo": "Em cúpula em Utah, autoridades admitem confusão sobre quem regula ferramentas autônomas de IA, sem apresentar solução imediata.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/"
+      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/"
     },
     {
-      "titulo": "RSNA 2026: FDA fala sobre IA generativa em radiologia e riscos jurídicos",
-      "resumo": "Cobertura do congresso de radiologia trata da regulação de IA generativa pelo FDA, responsabilidade legal e ressonância de corpo inteiro.",
+      "titulo": "Oura entra em projeto da ARPA-H para IA que detecta piora da insuficiência cardíaca",
+      "resumo": "Fabricante do anel inteligente recebe US$ 2 milhões para desenvolver ferramenta de IA com autorização do FDA.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/"
+      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
     },
     {
-      "titulo": "Zocdoc leva agendamento de consultas ao agente de IA Muse, da Meta",
-      "resumo": "Via servidor MCP, o agente busca, compara e agenda entre mais de 200 mil médicos e ainda checa a franquia do plano.",
-      "veiculo": "HIT Consultant",
-      "link": "https://hitconsultant.net/2026/12/03/zocdoc-brings-appointment-booking-deductible-checks-muse-meta/"
+      "titulo": "Humana e Ochsner testam IA que automatiza pedidos de autorização prévia",
+      "resumo": "Piloto automatiza boa parte das solicitações e a operadora já negocia levar o modelo a novos sistemas no primeiro trimestre.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
     },
     {
-      "titulo": "Eric Topol: a IA transformou matemática e computação; a medicina é a próxima?",
-      "resumo": "Após conversa com Steven Strogatz, Topol discute provas feitas por IA e o que esse avanço sinaliza para a prática médica.",
-      "veiculo": "Ground Truths (Eric Topol)",
-      "link": "https://erictopol.substack.com/p/math-and-computer-science-have-been"
+      "titulo": "Duke Cancer Institute leva agente de voz com IA à linha de triagem de enfermagem",
+      "resumo": "Ferramenta reduziu de 75% para 26% as ligações encaminhadas diretamente às enfermeiras de triagem.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
+    },
+    {
+      "titulo": "Anthropic, Google, Microsoft e OpenAI vão financiar pesquisa comportamental sobre chatbots",
+      "resumo": "Laboratórios de IA anunciam apoio a estudos de ciência comportamental sobre o uso de chatbots, inclusive em saúde.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/"
+    },
+    {
+      "titulo": "CEO da AMA alerta que responsabilidade legal pela IA será tema central em 2027",
+      "resumo": "John Whyte diz que desenvolvedores tentam transferir o risco aos médicos; 81% dos médicos americanos já usam IA no trabalho.",
+      "veiculo": "Chief Healthcare Executive",
+      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
     }
   ]
 }
