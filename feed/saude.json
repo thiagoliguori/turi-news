@@ -1,37 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-09",
-  "geradoEm": "2026-12-09T11:58:51-03:00",
+  "data": "2026-12-10",
+  "geradoEm": "2026-12-10T08:41:20-03:00",
   "itens": [
     {
-      "titulo": "Câmara aprova PL da interoperabilidade de dados em saúde e texto segue para o Senado",
-      "resumo": "PL 5.875/2013 dá base legal à RNDS e obriga troca de dados entre sistemas públicos e privados; Hugo Motta pede prioridade ao Senado.",
+      "titulo": "Uso de IA na saúde avança no Brasil, mas só 6% relatam adoção oficial",
+      "resumo": "Pesquisa Opinion Box e Rivio mostra 66% dos profissionais em instituições que usam IA sem integração oficial, ante 44% em janeiro.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
+    },
+    {
+      "titulo": "Healthtech brasileira Raras Health entra em programa de aceleração da Mayo Clinic",
+      "resumo": "Única brasileira selecionada no Mayo Clinic Platform Accelerate, a startup usa IA para encurtar o diagnóstico de doenças raras.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/09/12/2026/raras-health-e-selecionada-para-programa-de-aceleracao-da-mayo-clinic/"
+    },
+    {
+      "titulo": "Com IA como pano de fundo, setor debate integração de tecnologias e modelos de cuidado",
+      "resumo": "Decoded HLTH 2026 em São Paulo discutiu wearables, IA, cuidado com GLP-1 e atenção domiciliar à luz do evento de Las Vegas.",
       "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/camara-aprova-pl-da-interoperabilidade-de-dados-em-saude-texto-segue-para-o-senado/"
+      "link": "https://futurodasaude.com.br/hlth-evento-2026-integracao-novas-tecnologias-modelos-de-cuidado/"
     },
     {
-      "titulo": "Healthtech Suridata capta R$ 3 milhões para IA voltada à saúde suplementar",
-      "resumo": "Rodada seed liderada por Triaxis e Crescera financia expansão comercial e novos produtos de IA para operadoras, corretoras e hospitais.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/08/12/2026/suridata-capta-r3-milhoes-para-expandir-plataforma-de-inteligencia-de-dados-e-ia-para-o-mercado-de-saude-suplementar/"
+      "titulo": "Ministério da Saúde abre mestrado em modelos de decisão para profissionais do SUS na Amazônia",
+      "resumo": "Curso da UFPB, ligado ao projeto SABIA-SUS de dados e IA, oferece 30 vagas com inscrições até 11 de janeiro.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
     },
     {
-      "titulo": "Só 18% dos estabelecimentos de saúde usam IA, apesar de 92% terem prontuário eletrônico",
-      "resumo": "Artigo usa dados da TIC Saúde 2025 para discutir barreiras de adoção da IA nas clínicas sob a nova resolução do CFM.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/07/12/2026/o-desafio-de-implementar-a-ia-na-rotina-das-clinicas/"
-    },
-    {
-      "titulo": "IA na saúde precisa transformar dados em decisão sem desumanizar o cuidado",
-      "resumo": "Diretor da HealthBit cita 546 mil afastamentos por transtornos mentais em 2025 e sinistralidade acima de 80% nos planos.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
-    },
-    {
-      "titulo": "Decoded HLTH 2026 traz ao Brasil as tendências do maior evento de inovação em saúde",
-      "resumo": "Encontro do Futuro da Saúde, com ISA Saúde e Grupo Fleury, discute desdobramentos no Brasil do HLTH de Las Vegas.",
+      "titulo": "Marco regulatório de IA na saúde segue travado entre dúvidas sobre responsabilidade e risco",
+      "resumo": "PL 2.338/2023 aguarda parecer na Câmara e o PL 931/2026, específico para saúde, ainda não tem data de votação.",
       "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/evento-decoded-hlth-2026/"
+      "link": "https://futurodasaude.com.br/marco-regulatorio-2026-enquanto-duvidas-regulatorias-persistem/"
+    },
+    {
+      "titulo": "Estados americanos criam regras próprias de IA na saúde enquanto norma federal segue indefinida",
+      "resumo": "Leis estaduais avançam sobre transparência de chatbots, escribas ambientais e saúde mental, criando um mosaico regulatório nos Estados Unidos.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
     }
   ]
 }
