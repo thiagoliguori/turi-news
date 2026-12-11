@@ -1,43 +1,49 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-10",
-  "geradoEm": "2026-12-10T08:41:20-03:00",
+  "data": "2026-12-11",
+  "geradoEm": "2026-12-11T09:11:57-03:00",
   "itens": [
     {
-      "titulo": "Uso de IA na saúde avança no Brasil, mas só 6% relatam adoção oficial",
-      "resumo": "Pesquisa Opinion Box e Rivio mostra 66% dos profissionais em instituições que usam IA sem integração oficial, ante 44% em janeiro.",
+      "titulo": "Calculadora com IA ajuda a decidir sobre quimioterapia no câncer de mama",
+      "resumo": "Ferramenta do GBECAM com a startup Huna estima risco de recidiva com dados brasileiros; validação com pacientes do SUS está prevista.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
+    },
+    {
+      "titulo": "O desafio de implementar a IA na rotina das clínicas",
+      "resumo": "Segundo a TIC Saúde, 18% dos estabelecimentos brasileiros já usam IA; texto discute barreiras práticas de adoção nas clínicas.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
+      "link": "https://saudedigitalnews.com.br/07/12/2026/o-desafio-de-implementar-a-ia-na-rotina-das-clinicas/"
     },
     {
-      "titulo": "Healthtech brasileira Raras Health entra em programa de aceleração da Mayo Clinic",
-      "resumo": "Única brasileira selecionada no Mayo Clinic Platform Accelerate, a startup usa IA para encurtar o diagnóstico de doenças raras.",
+      "titulo": "Governo e USP discutem oportunidades e desafios da IA no SUS",
+      "resumo": "Webinário com Conass, Conasems e Cetic.br debateu como levar inteligência artificial à saúde pública com governança.",
+      "veiculo": "Ministério da Gestão e da Inovação",
+      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-vai-discutir-oportunidades-e-desafios-da-inteligencia-artificial-no-sus"
+    },
+    {
+      "titulo": "IA na saúde: transformar dados em decisões sem desumanizar o cuidado",
+      "resumo": "Artigo discute governança de dados, privacidade e supervisão humana no uso de IA na prática médica brasileira.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/raras-health-e-selecionada-para-programa-de-aceleracao-da-mayo-clinic/"
+      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
     },
     {
-      "titulo": "Com IA como pano de fundo, setor debate integração de tecnologias e modelos de cuidado",
-      "resumo": "Decoded HLTH 2026 em São Paulo discutiu wearables, IA, cuidado com GLP-1 e atenção domiciliar à luz do evento de Las Vegas.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/hlth-evento-2026-integracao-novas-tecnologias-modelos-de-cuidado/"
-    },
-    {
-      "titulo": "Ministério da Saúde abre mestrado em modelos de decisão para profissionais do SUS na Amazônia",
-      "resumo": "Curso da UFPB, ligado ao projeto SABIA-SUS de dados e IA, oferece 30 vagas com inscrições até 11 de janeiro.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
-    },
-    {
-      "titulo": "Marco regulatório de IA na saúde segue travado entre dúvidas sobre responsabilidade e risco",
-      "resumo": "PL 2.338/2023 aguarda parecer na Câmara e o PL 931/2026, específico para saúde, ainda não tem data de votação.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/marco-regulatorio-2026-enquanto-duvidas-regulatorias-persistem/"
-    },
-    {
-      "titulo": "Estados americanos criam regras próprias de IA na saúde enquanto norma federal segue indefinida",
-      "resumo": "Leis estaduais avançam sobre transparência de chatbots, escribas ambientais e saúde mental, criando um mosaico regulatório nos Estados Unidos.",
+      "titulo": "Sistemas de saúde americanos apostam em atendimento ambulatorial e IA para crescer",
+      "resumo": "Pesquisa mostra líderes hospitalares planejando ampliar o uso clínico de IA nos próximos três anos junto com a expansão de clínicas.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
+      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
+    },
+    {
+      "titulo": "Sistema com IA e robótica seleciona espermatozoides para fertilização in vitro",
+      "resumo": "Sistema automatizado concordou com embriologistas experientes em 95% das escolhas, sem intervenção humana no processo.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
+    },
+    {
+      "titulo": "Executivos de saúde avaliam o que marcou 2026",
+      "resumo": "IA se espalhou rápido por documentação, codificação e autorização prévia, mas seu papel em diagnóstico e tratamento segue em debate.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-2"
     }
   ]
 }
