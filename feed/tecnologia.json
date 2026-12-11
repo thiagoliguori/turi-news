@@ -1,43 +1,49 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-10",
-  "geradoEm": "2026-12-10T08:57:48-03:00",
+  "data": "2026-12-11",
+  "geradoEm": "2026-12-11T09:12:03-03:00",
   "itens": [
     {
-      "titulo": "Casa Branca, FDA e estados tentam resolver o quebra-cabeça da supervisão de IA na saúde",
-      "resumo": "Em cúpula em Utah, autoridades admitem confusão sobre quem regula ferramentas autônomas de IA, sem apresentar solução imediata.",
+      "titulo": "Novo chefe de tecnologia do FDA vê IA como apoio aos especialistas da agência",
+      "resumo": "Jared Seehafer, primeiro vice-comissário de tecnologia do FDA, fala sobre uso de IA interna e supervisão de dispositivos com IA.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/"
+      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
     },
     {
-      "titulo": "Oura entra em projeto da ARPA-H para IA que detecta piora da insuficiência cardíaca",
-      "resumo": "Fabricante do anel inteligente recebe US$ 2 milhões para desenvolver ferramenta de IA com autorização do FDA.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
-    },
-    {
-      "titulo": "Humana e Ochsner testam IA que automatiza pedidos de autorização prévia",
-      "resumo": "Piloto automatiza boa parte das solicitações e a operadora já negocia levar o modelo a novos sistemas no primeiro trimestre.",
+      "titulo": "Doximity lança checagem de autorização prévia em seu escriba de IA",
+      "resumo": "Recurso compara a nota clínica com as políticas de nove grandes operadoras antes do pedido de autorização.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/"
+      "link": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/"
     },
     {
-      "titulo": "Duke Cancer Institute leva agente de voz com IA à linha de triagem de enfermagem",
-      "resumo": "Ferramenta reduziu de 75% para 26% as ligações encaminhadas diretamente às enfermeiras de triagem.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
-    },
-    {
-      "titulo": "Anthropic, Google, Microsoft e OpenAI vão financiar pesquisa comportamental sobre chatbots",
-      "resumo": "Laboratórios de IA anunciam apoio a estudos de ciência comportamental sobre o uso de chatbots, inclusive em saúde.",
+      "titulo": "Regulação de IA generativa em radiologia segue em aberto no FDA",
+      "resumo": "No RSNA, FDA não definiu regras para IA generativa; radiologia concentra 76% dos 1.614 dispositivos com IA autorizados.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/"
+      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
     },
     {
-      "titulo": "CEO da AMA alerta que responsabilidade legal pela IA será tema central em 2027",
-      "resumo": "John Whyte diz que desenvolvedores tentam transferir o risco aos médicos; 81% dos médicos americanos já usam IA no trabalho.",
-      "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
+      "titulo": "Waystar entra no Gemini for Healthcare do Google Cloud e Oracle lança agentes para estudos clínicos",
+      "resumo": "Resumo semanal traz integração de ferramentas de ciclo de receita ao Gemini e agentes de IA da Oracle para pesquisa clínica.",
+      "veiculo": "Fierce Healthcare",
+      "link": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai"
+    },
+    {
+      "titulo": "A medicina está pronta para a IA agêntica?",
+      "resumo": "Reportagem mostra sistemas autônomos de IA chegando aos fluxos hospitalares e as questões de segurança e responsabilização envolvidas.",
+      "veiculo": "Nature Medicine",
+      "link": "https://www.nature.com/articles/s41591-026-04795-8"
+    },
+    {
+      "titulo": "ChatGPT acerta 85% de casos clínicos multimodais de revistas médicas",
+      "resumo": "Estudo com 3.505 casos de Lancet, NEJM e JAMA; autores pedem estudos prospectivos com revisão médica em tempo real.",
+      "veiculo": "npj Health Systems",
+      "link": "https://www.nature.com/articles/s44401-026-00175-z"
+    },
+    {
+      "titulo": "Executivos de saúde avaliam 2026, com destaque para o FDA e a IA generativa",
+      "resumo": "Michael Howell, do Google, destaca a discussão formal aberta pelo FDA sobre como avaliar IA generativa em dispositivos médicos.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-1"
     }
   ]
 }
