@@ -1,49 +1,73 @@
 {
   "fonte": "A saúde em News",
   "data": "2026-12-11",
-  "geradoEm": "2026-12-11T09:11:57-03:00",
+  "geradoEm": "2026-12-11T09:38:07-03:00",
   "itens": [
     {
-      "titulo": "Calculadora com IA ajuda a decidir sobre quimioterapia no câncer de mama",
-      "resumo": "Ferramenta do GBECAM com a startup Huna estima risco de recidiva com dados brasileiros; validação com pacientes do SUS está prevista.",
-      "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
+      "titulo": "Planos de saúde faturam mais, mas lucram 12,7% menos até setembro",
+      "resumo": "Receita da saúde suplementar sobe a R$ 310,3 bi, mas lucro cai de R$ 17,9 bi para R$ 15,6 bi, com sinistralidade de 82,6% (ANS).",
+      "veiculo": "Economic News Brasil",
+      "link": "https://economicnewsbrasil.com.br/2026/12/09/lucro-dos-planos-de-saude-2026/"
     },
     {
-      "titulo": "O desafio de implementar a IA na rotina das clínicas",
-      "resumo": "Segundo a TIC Saúde, 18% dos estabelecimentos brasileiros já usam IA; texto discute barreiras práticas de adoção nas clínicas.",
+      "titulo": "Oncoclínicas cobra R$ 91,7 mi da Unimed e ameaça rescindir contrato em 5 dias",
+      "resumo": "Oncoclínicas dá 5 dias para a Unimed do Brasil pagar R$ 91,7 mi; exposição total chega a R$ 167,4 mi e novos pacientes foram suspensos.",
+      "veiculo": "InfoMoney",
+      "link": "https://www.infomoney.com.br/mercados/oncoclinicas-cobra-r-917-mi-da-unimed-e-ameaca-rescindir-contrato-em-5-dias/"
+    },
+    {
+      "titulo": "Anvisa aprova duas novas canetas de semaglutida (EMS e Libbs)",
+      "resumo": "Anvisa registra o Ozivy (EMS), 1º para controle de peso feito no Brasil, e o Glinovy (Libbs), para diabetes tipo 2.",
+      "veiculo": "Anvisa",
+      "link": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida"
+    },
+    {
+      "titulo": "Uso de IA na saúde cresce no Brasil, mas só 6% têm adoção oficial",
+      "resumo": "Pesquisa Opinion Box/Rivio com 327 profissionais: 66% usam IA de forma pontual, mas só 6% relatam adoção institucional oficial.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/07/12/2026/o-desafio-de-implementar-a-ia-na-rotina-das-clinicas/"
+      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
     },
     {
-      "titulo": "Governo e USP discutem oportunidades e desafios da IA no SUS",
-      "resumo": "Webinário com Conass, Conasems e Cetic.br debateu como levar inteligência artificial à saúde pública com governança.",
-      "veiculo": "Ministério da Gestão e da Inovação",
-      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-vai-discutir-oportunidades-e-desafios-da-inteligencia-artificial-no-sus"
+      "titulo": "Médico pode usar IA na consulta? O que diz a regra do CFM",
+      "resumo": "Resolução CFM 2.454/2026 permite IA como apoio, mantém diagnóstico sob o médico e garante ao paciente o direito de saber e recusar.",
+      "veiculo": "Cadaminuto",
+      "link": "https://cadaminuto.com.br/noticia/2026/12/10/medico-pode-usar-inteligencia-artificial-durante-a-consulta-veja-o-que-preve-a-regra-do-cfm"
     },
     {
-      "titulo": "IA na saúde: transformar dados em decisões sem desumanizar o cuidado",
-      "resumo": "Artigo discute governança de dados, privacidade e supervisão humana no uso de IA na prática médica brasileira.",
+      "titulo": "Golpe usa deepfake de Drauzio Varella para vender cápsulas sem registro na Anvisa",
+      "resumo": "Agência Lupa classifica como falso vídeo com IA de Drauzio Varella que vende o suplemento Glico Prime, sem registro, por até R$ 867.",
+      "veiculo": "Agência Lupa",
+      "link": "https://www.agencialupa.org/jornalismo/2026/12/10/golpe-usa-imagem-de-ia-de-drauzio-varella-para-vender-capsulas-sem-registro-na-anvisa"
+    },
+    {
+      "titulo": "Alagoas prorroga por um ano contrato de telemedicina de R$ 225,1 milhões",
+      "resumo": "Alagoas Ativos renova por 12 meses contrato de telessaúde com a Integra Saúde Digital, a cerca de R$ 18,76 mi por mês, até dez/2027.",
+      "veiculo": "Cadaminuto",
+      "link": "https://www.cadaminuto.com.br/noticia/2026/12/11/contrato-de-r-225-1-milhoes-para-servicos-de-telemedicina-em-alagoas-e-prorrogado-por-um-ano"
+    },
+    {
+      "titulo": "SUS amplia oferta de medicamentos contra o câncer e define regras para o abemaciclibe",
+      "resumo": "Nota Técnica 87/2026 define envio de abemaciclibe para câncer de mama inicial de alto risco e amplia para 5 tratamentos oncológicos.",
+      "veiculo": "FarmaCerto",
+      "link": "https://farmacerto.com/abemaciclibe-sus-af-onco-cadastro-remessa-dezembro/"
+    },
+    {
+      "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para o SUS",
+      "resumo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox; país soma 2.604 casos em 2026, alta de 40,8% ante 2025.",
+      "veiculo": "TV Sim Brasil",
+      "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/11/brasil-recebe-25-mil-doses-vacina-mpox-2604-casos"
+    },
+    {
+      "titulo": "Decoded HLTH 2026 debate tendências globais de inovação em saúde e reflexos no Brasil",
+      "resumo": "Futuro da Saúde reúne Unimed CNU, Afya, ISA Saúde, SulAmérica, Prevent Senior e Fleury para traduzir o HLTH de Las Vegas ao Brasil.",
+      "veiculo": "Futuro da Saúde",
+      "link": "https://futurodasaude.com.br/evento-decoded-hlth-2026/"
+    },
+    {
+      "titulo": "Relatório aponta que a IA já faz parte da jornada do paciente, mas exige validação clínica",
+      "resumo": "Future Ready Healthcare 2026 (Wolters Kluwer): 52% dos pacientes pesquisam sintomas com IA e 78% esperam que o médico valide a informação.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/02/12/2026/ia-na-saude-o-desafio-de-transformar-dados-em-decisoes-sem-desumanizar-o-cuidado/"
-    },
-    {
-      "titulo": "Sistemas de saúde americanos apostam em atendimento ambulatorial e IA para crescer",
-      "resumo": "Pesquisa mostra líderes hospitalares planejando ampliar o uso clínico de IA nos próximos três anos junto com a expansão de clínicas.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
-    },
-    {
-      "titulo": "Sistema com IA e robótica seleciona espermatozoides para fertilização in vitro",
-      "resumo": "Sistema automatizado concordou com embriologistas experientes em 95% das escolhas, sem intervenção humana no processo.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
-    },
-    {
-      "titulo": "Executivos de saúde avaliam o que marcou 2026",
-      "resumo": "IA se espalhou rápido por documentação, codificação e autorização prévia, mas seu papel em diagnóstico e tratamento segue em debate.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-2"
+      "link": "https://saudedigitalnews.com.br/10/12/2026/plataformas-de-ia-reformulam-a-experiencia-do-paciente-em-atendimentos/"
     }
   ]
 }
