@@ -1,49 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-11",
-  "geradoEm": "2026-12-11T09:12:03-03:00",
+  "data": "2026-12-12",
+  "geradoEm": "2026-12-12T10:53:03-03:00",
   "itens": [
     {
-      "titulo": "Novo chefe de tecnologia do FDA vê IA como apoio aos especialistas da agência",
-      "resumo": "Jared Seehafer, primeiro vice-comissário de tecnologia do FDA, fala sobre uso de IA interna e supervisão de dispositivos com IA.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
+      "titulo": "FDA contrata ECRI para monitorar desempenho real de dispositivos com IA em hospitais",
+      "resumo": "ECRI vai analisar 12 meses de dados hospitalares, testar dispositivos em laboratório e publicar painéis abertos ao público.",
+      "veiculo": "MD+DI",
+      "link": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
     },
     {
-      "titulo": "Doximity lança checagem de autorização prévia em seu escriba de IA",
-      "resumo": "Recurso compara a nota clínica com as políticas de nove grandes operadoras antes do pedido de autorização.",
+      "titulo": "FDA autorizou 352 dispositivos com IA no ano fiscal de 2026, alta de 9%",
+      "resumo": "Autorizações seguem crescendo, mas em ritmo menor, e a radiologia perde participação no total de aprovações.",
+      "veiculo": "Medtech Insight",
+      "link": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-ai-device-authorizations-still-rising-but-growth-slows-to-9-as-radiology-share-slips-ATJLXY6LJ5C3LLFJL2QVA6X7CU"
+    },
+    {
+      "titulo": "Google lança MedGemma 2, modelo aberto de saúde que roda até offline no celular",
+      "resumo": "Baseado no Gemma 4, traz chamada nativa de ferramentas clínicas e respostas com citação de diretrizes; Google pede validação independente.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/"
+      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
     },
     {
-      "titulo": "Regulação de IA generativa em radiologia segue em aberto no FDA",
-      "resumo": "No RSNA, FDA não definiu regras para IA generativa; radiologia concentra 76% dos 1.614 dispositivos com IA autorizados.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+      "titulo": "Labcorp conecta resultados de exames ao ChatGPT Health",
+      "resumo": "Usuários nos EUA podem levar exames do MyLabcorp ao ChatGPT, tirar dúvidas e agendar testes pelo Labcorp OnDemand.",
+      "veiculo": "HIT Consultant",
+      "link": "https://hitconsultant.net/2026/12/09/labcorp-integrates-with-chatgpt-consumer-lab-results-testing-services/"
     },
     {
-      "titulo": "Waystar entra no Gemini for Healthcare do Google Cloud e Oracle lança agentes para estudos clínicos",
-      "resumo": "Resumo semanal traz integração de ferramentas de ciclo de receita ao Gemini e agentes de IA da Oracle para pesquisa clínica.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai"
-    },
-    {
-      "titulo": "A medicina está pronta para a IA agêntica?",
-      "resumo": "Reportagem mostra sistemas autônomos de IA chegando aos fluxos hospitalares e as questões de segurança e responsabilização envolvidas.",
-      "veiculo": "Nature Medicine",
-      "link": "https://www.nature.com/articles/s41591-026-04795-8"
-    },
-    {
-      "titulo": "ChatGPT acerta 85% de casos clínicos multimodais de revistas médicas",
-      "resumo": "Estudo com 3.505 casos de Lancet, NEJM e JAMA; autores pedem estudos prospectivos com revisão médica em tempo real.",
-      "veiculo": "npj Health Systems",
-      "link": "https://www.nature.com/articles/s44401-026-00175-z"
-    },
-    {
-      "titulo": "Executivos de saúde avaliam 2026, com destaque para o FDA e a IA generativa",
-      "resumo": "Michael Howell, do Google, destaca a discussão formal aberta pelo FDA sobre como avaliar IA generativa em dispositivos médicos.",
+      "titulo": "Seguradora com IA Antidote Health capta US$ 200 milhões e vale US$ 1,2 bilhão",
+      "resumo": "Rodada liderada pela Flint Capital combina equity e crédito para expandir o plano com atenção primária virtual.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-1"
+      "link": "https://www.mobihealthnews.com/news/antidote-health-secures-200m-12b-valuation"
+    },
+    {
+      "titulo": "Executivos de saúde avaliam 2026: quem deve supervisionar a IA nos hospitais",
+      "resumo": "Segunda parte da série discute governança da IA e como os sistemas de saúde medem se ela melhora o cuidado.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-2"
     }
   ]
 }
