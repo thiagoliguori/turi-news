@@ -1,73 +1,37 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-11",
-  "geradoEm": "2026-12-11T09:38:07-03:00",
+  "data": "2026-12-12",
+  "geradoEm": "2026-12-12T10:52:58-03:00",
   "itens": [
     {
-      "titulo": "Planos de saúde faturam mais, mas lucram 12,7% menos até setembro",
-      "resumo": "Receita da saúde suplementar sobe a R$ 310,3 bi, mas lucro cai de R$ 17,9 bi para R$ 15,6 bi, com sinistralidade de 82,6% (ANS).",
-      "veiculo": "Economic News Brasil",
-      "link": "https://economicnewsbrasil.com.br/2026/12/09/lucro-dos-planos-de-saude-2026/"
+      "titulo": "Simpósio do Ministério da Saúde apresenta avanços da Rede Nacional de Dados em Saúde",
+      "resumo": "II Simpósio de Transformação Digital no SUS lança a plataforma SUS Digital Gestor, com indicadores para gestores federais, estaduais e municipais.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/simposio-internacional-destaca-avancos-da-rede-nacional-de-dados-em-saude-e-uso-das-informacoes-por-gestores-profissionais-cidadaos-e-pesquisadores"
     },
     {
-      "titulo": "Oncoclínicas cobra R$ 91,7 mi da Unimed e ameaça rescindir contrato em 5 dias",
-      "resumo": "Oncoclínicas dá 5 dias para a Unimed do Brasil pagar R$ 91,7 mi; exposição total chega a R$ 167,4 mi e novos pacientes foram suspensos.",
-      "veiculo": "InfoMoney",
-      "link": "https://www.infomoney.com.br/mercados/oncoclinicas-cobra-r-917-mi-da-unimed-e-ameaca-rescindir-contrato-em-5-dias/"
+      "titulo": "Ministério da Saúde defende IA como apoio, e não substituta, da decisão clínica no SUS",
+      "resumo": "No encontro da ImpulsoGov, Adriano Massuda cita a Rede Nacional de Hospitais Inteligentes, em implantação em 13 estados.",
+      "veiculo": "Atual MT",
+      "link": "https://atualmt.com.br/2026/12/04/ministerio-da-saude-defende-dados-e-inteligencia-artificial-a-servico-do-cuidado-no-sus-em-encontro-da-impulsogov"
     },
     {
-      "titulo": "Anvisa aprova duas novas canetas de semaglutida (EMS e Libbs)",
-      "resumo": "Anvisa registra o Ozivy (EMS), 1º para controle de peso feito no Brasil, e o Glinovy (Libbs), para diabetes tipo 2.",
-      "veiculo": "Anvisa",
-      "link": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida"
+      "titulo": "71% dos brasileiros usaram IA para tirar dúvidas de saúde no último ano",
+      "resumo": "Pesquisa com 500 adultos aponta uso maior entre pessoas com doenças crônicas e relatos de mais ansiedade e confusão.",
+      "veiculo": "BRA 1",
+      "link": "https://www.bra1.com.br/geral/id-741390/estudo_revela_que_uso_de_ia_para_duvidas_de_saude_aumenta_ansiedade_e_confusao_nos_brasileiros"
     },
     {
-      "titulo": "Uso de IA na saúde cresce no Brasil, mas só 6% têm adoção oficial",
-      "resumo": "Pesquisa Opinion Box/Rivio com 327 profissionais: 66% usam IA de forma pontual, mas só 6% relatam adoção institucional oficial.",
+      "titulo": "Healthtech brasileira é selecionada para programa de inovação do Reino Unido",
+      "resumo": "Empresa entra no London Pathfinder, programa de dez semanas que reúne 20 companhias de saúde digital focadas em cuidado comunitário.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
+      "link": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/"
     },
     {
-      "titulo": "Médico pode usar IA na consulta? O que diz a regra do CFM",
-      "resumo": "Resolução CFM 2.454/2026 permite IA como apoio, mantém diagnóstico sob o médico e garante ao paciente o direito de saber e recusar.",
-      "veiculo": "Cadaminuto",
-      "link": "https://cadaminuto.com.br/noticia/2026/12/10/medico-pode-usar-inteligencia-artificial-durante-a-consulta-veja-o-que-preve-a-regra-do-cfm"
-    },
-    {
-      "titulo": "Golpe usa deepfake de Drauzio Varella para vender cápsulas sem registro na Anvisa",
-      "resumo": "Agência Lupa classifica como falso vídeo com IA de Drauzio Varella que vende o suplemento Glico Prime, sem registro, por até R$ 867.",
-      "veiculo": "Agência Lupa",
-      "link": "https://www.agencialupa.org/jornalismo/2026/12/10/golpe-usa-imagem-de-ia-de-drauzio-varella-para-vender-capsulas-sem-registro-na-anvisa"
-    },
-    {
-      "titulo": "Alagoas prorroga por um ano contrato de telemedicina de R$ 225,1 milhões",
-      "resumo": "Alagoas Ativos renova por 12 meses contrato de telessaúde com a Integra Saúde Digital, a cerca de R$ 18,76 mi por mês, até dez/2027.",
-      "veiculo": "Cadaminuto",
-      "link": "https://www.cadaminuto.com.br/noticia/2026/12/11/contrato-de-r-225-1-milhoes-para-servicos-de-telemedicina-em-alagoas-e-prorrogado-por-um-ano"
-    },
-    {
-      "titulo": "SUS amplia oferta de medicamentos contra o câncer e define regras para o abemaciclibe",
-      "resumo": "Nota Técnica 87/2026 define envio de abemaciclibe para câncer de mama inicial de alto risco e amplia para 5 tratamentos oncológicos.",
-      "veiculo": "FarmaCerto",
-      "link": "https://farmacerto.com/abemaciclibe-sus-af-onco-cadastro-remessa-dezembro/"
-    },
-    {
-      "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para o SUS",
-      "resumo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox; país soma 2.604 casos em 2026, alta de 40,8% ante 2025.",
-      "veiculo": "TV Sim Brasil",
-      "link": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/11/brasil-recebe-25-mil-doses-vacina-mpox-2604-casos"
-    },
-    {
-      "titulo": "Decoded HLTH 2026 debate tendências globais de inovação em saúde e reflexos no Brasil",
-      "resumo": "Futuro da Saúde reúne Unimed CNU, Afya, ISA Saúde, SulAmérica, Prevent Senior e Fleury para traduzir o HLTH de Las Vegas ao Brasil.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/evento-decoded-hlth-2026/"
-    },
-    {
-      "titulo": "Relatório aponta que a IA já faz parte da jornada do paciente, mas exige validação clínica",
-      "resumo": "Future Ready Healthcare 2026 (Wolters Kluwer): 52% dos pacientes pesquisam sintomas com IA e 78% esperam que o médico valide a informação.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/10/12/2026/plataformas-de-ia-reformulam-a-experiencia-do-paciente-em-atendimentos/"
+      "titulo": "IA para doenças raras aumenta acerto diagnóstico de médicos em ensaio randomizado",
+      "resumo": "Com 84 médicos de 28 hospitais, o modelo RaDaR elevou a acurácia em 21,4 pontos; autores alertam para excesso de confiança.",
+      "veiculo": "Nature Medicine",
+      "link": "https://www.nature.com/articles/s41591-026-04765-0"
     }
   ]
 }
