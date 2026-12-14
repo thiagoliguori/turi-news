@@ -1,37 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-12",
-  "geradoEm": "2026-12-12T10:52:58-03:00",
+  "data": "2026-12-14",
+  "geradoEm": "2026-12-14T08:08:11-03:00",
   "itens": [
     {
-      "titulo": "Simpósio do Ministério da Saúde apresenta avanços da Rede Nacional de Dados em Saúde",
-      "resumo": "II Simpósio de Transformação Digital no SUS lança a plataforma SUS Digital Gestor, com indicadores para gestores federais, estaduais e municipais.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/simposio-internacional-destaca-avancos-da-rede-nacional-de-dados-em-saude-e-uso-das-informacoes-por-gestores-profissionais-cidadaos-e-pesquisadores"
+      "titulo": "Ferramenta brasileira com IA ajuda a decidir tratamento do câncer de mama",
+      "resumo": "Calculadora gratuita do GBECAM com a startup Huna estima risco no Oncotype DX usando três dados do laudo; validação no SUS virá.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
     },
     {
-      "titulo": "Ministério da Saúde defende IA como apoio, e não substituta, da decisão clínica no SUS",
-      "resumo": "No encontro da ImpulsoGov, Adriano Massuda cita a Rede Nacional de Hospitais Inteligentes, em implantação em 13 estados.",
-      "veiculo": "Atual MT",
-      "link": "https://atualmt.com.br/2026/12/04/ministerio-da-saude-defende-dados-e-inteligencia-artificial-a-servico-do-cuidado-no-sus-em-encontro-da-impulsogov"
-    },
-    {
-      "titulo": "71% dos brasileiros usaram IA para tirar dúvidas de saúde no último ano",
-      "resumo": "Pesquisa com 500 adultos aponta uso maior entre pessoas com doenças crônicas e relatos de mais ansiedade e confusão.",
-      "veiculo": "BRA 1",
-      "link": "https://www.bra1.com.br/geral/id-741390/estudo_revela_que_uso_de_ia_para_duvidas_de_saude_aumenta_ansiedade_e_confusao_nos_brasileiros"
-    },
-    {
-      "titulo": "Healthtech brasileira é selecionada para programa de inovação do Reino Unido",
-      "resumo": "Empresa entra no London Pathfinder, programa de dez semanas que reúne 20 companhias de saúde digital focadas em cuidado comunitário.",
+      "titulo": "Uso de IA na saúde cresce no Brasil, mas só 6% relatam adoção oficial",
+      "resumo": "Pesquisa com 327 profissionais mostra 66% em instituições que usam IA sem integração oficial, contra 44% em janeiro.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/"
+      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
     },
     {
-      "titulo": "IA para doenças raras aumenta acerto diagnóstico de médicos em ensaio randomizado",
-      "resumo": "Com 84 médicos de 28 hospitais, o modelo RaDaR elevou a acurácia em 21,4 pontos; autores alertam para excesso de confiança.",
-      "veiculo": "Nature Medicine",
-      "link": "https://www.nature.com/articles/s41591-026-04765-0"
+      "titulo": "Healthtech brasileira de doenças raras entra em aceleradora da Mayo Clinic",
+      "resumo": "Raras Health, que usa IA para encurtar o diagnóstico de doenças raras, é a única brasileira no Mayo Clinic Platform Accelerate.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/09/12/2026/raras-health-e-selecionada-para-programa-de-aceleracao-da-mayo-clinic/"
+    },
+    {
+      "titulo": "Marco legal da IA pode avançar ainda em 2026, mas dúvidas regulatórias persistem",
+      "resumo": "Há pressão para votar o PL 2.338/2023 neste ano, mas aprovação integral é improvável; PL 931/2026 sobre IA na saúde aguarda comissão.",
+      "veiculo": "Futuro da Saúde",
+      "link": "https://futurodasaude.com.br/marco-regulatorio-2026-enquanto-duvidas-regulatorias-persistem/"
+    },
+    {
+      "titulo": "Sistema com IA e robótica seleciona espermatozoides sem embriologista e resulta em gravidez",
+      "resumo": "O BAIBYS concordou em 95% com a escolha de especialista humano; caso em Paris terminou em parto saudável.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
+    },
+    {
+      "titulo": "Hospitais americanos apostam em ambulatórios e IA para crescer, aponta pesquisa",
+      "resumo": "Levantamento da Chartis mostra doenças crônicas e triagem de sintomas como principais usos clínicos de IA em avaliação pelos executivos.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
     }
   ]
 }
