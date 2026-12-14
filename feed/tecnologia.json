@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-12",
-  "geradoEm": "2026-12-12T10:53:03-03:00",
+  "data": "2026-12-14",
+  "geradoEm": "2026-12-14T08:08:16-03:00",
   "itens": [
     {
-      "titulo": "FDA contrata ECRI para monitorar desempenho real de dispositivos com IA em hospitais",
-      "resumo": "ECRI vai analisar 12 meses de dados hospitalares, testar dispositivos em laboratório e publicar painéis abertos ao público.",
-      "veiculo": "MD+DI",
-      "link": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+      "titulo": "Casa Branca, FDA e estados ainda não sabem como dividir a fiscalização da IA em saúde",
+      "resumo": "Em cúpula em Utah, autoridades admitiram confusão sobre quem regula ferramentas autônomas de IA clínica, sem propor solução imediata.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/"
     },
     {
-      "titulo": "FDA autorizou 352 dispositivos com IA no ano fiscal de 2026, alta de 9%",
-      "resumo": "Autorizações seguem crescendo, mas em ritmo menor, e a radiologia perde participação no total de aprovações.",
-      "veiculo": "Medtech Insight",
-      "link": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-ai-device-authorizations-still-rising-but-growth-slows-to-9-as-radiology-share-slips-ATJLXY6LJ5C3LLFJL2QVA6X7CU"
+      "titulo": "Nature propõe MedLog, padrão aberto para registrar cada uso de IA médica",
+      "resumo": "Protocolo com nove campos por evento foi testado em quatro sistemas de saúde e revelou falhas, mas ainda sem prova de benefício clínico.",
+      "veiculo": "Nature",
+      "link": "https://www.nature.com/articles/s41586-026-11510-7"
     },
     {
-      "titulo": "Google lança MedGemma 2, modelo aberto de saúde que roda até offline no celular",
-      "resumo": "Baseado no Gemma 4, traz chamada nativa de ferramentas clínicas e respostas com citação de diretrizes; Google pede validação independente.",
+      "titulo": "Duke Cancer Institute vai usar agente de IA na linha de triagem de enfermagem",
+      "resumo": "No piloto com a Ellipsis Health, chamadas enviadas direto às enfermeiras caíram de 75% para 26%, poupando cerca de 7.200 horas por ano.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
+      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/"
     },
     {
-      "titulo": "Labcorp conecta resultados de exames ao ChatGPT Health",
-      "resumo": "Usuários nos EUA podem levar exames do MyLabcorp ao ChatGPT, tirar dúvidas e agendar testes pelo Labcorp OnDemand.",
+      "titulo": "Ascertain capta US$ 24 milhões para automatizar burocracia com agentes de IA",
+      "resumo": "Rodada liderada por Deerfield e Alive VC amplia a plataforma de autorizações prévias, encaminhamentos e checagem de elegibilidade.",
+      "veiculo": "Fierce Healthcare",
+      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work"
+    },
+    {
+      "titulo": "Zocdoc passa a agendar consultas direto dentro do ChatGPT",
+      "resumo": "Parceria com a OpenAI mostra médicos verificados da rede do plano e horários em tempo real para marcar sem sair do chat.",
       "veiculo": "HIT Consultant",
-      "link": "https://hitconsultant.net/2026/12/09/labcorp-integrates-with-chatgpt-consumer-lab-results-testing-services/"
+      "link": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/"
     },
     {
-      "titulo": "Seguradora com IA Antidote Health capta US$ 200 milhões e vale US$ 1,2 bilhão",
-      "resumo": "Rodada liderada pela Flint Capital combina equity e crédito para expandir o plano com atenção primária virtual.",
+      "titulo": "Pesquisadores de Singapura transformam roupa em estetoscópio sem fio",
+      "resumo": "Tecido da NUS grava continuamente sons do coração e dos pulmões; equipe planeja usar IA para detectar anormalidades e prever piora.",
       "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/antidote-health-secures-200m-12b-valuation"
-    },
-    {
-      "titulo": "Executivos de saúde avaliam 2026: quem deve supervisionar a IA nos hospitais",
-      "resumo": "Segunda parte da série discute governança da IA e como os sistemas de saúde medem se ela melhora o cuidado.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/health-executives-what-stood-out-2026-part-2"
+      "link": "https://mobihealthnews.com/news/asia/nus-researchers-turn-clothing-wireless-steth"
     }
   ]
 }
