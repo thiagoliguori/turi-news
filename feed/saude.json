@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-14",
-  "geradoEm": "2026-12-14T08:08:11-03:00",
+  "data": "2026-12-15",
+  "geradoEm": "2026-12-15T08:08:21-03:00",
   "itens": [
     {
-      "titulo": "Ferramenta brasileira com IA ajuda a decidir tratamento do câncer de mama",
-      "resumo": "Calculadora gratuita do GBECAM com a startup Huna estima risco no Oncotype DX usando três dados do laudo; validação no SUS virá.",
-      "veiculo": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
-    },
-    {
-      "titulo": "Uso de IA na saúde cresce no Brasil, mas só 6% relatam adoção oficial",
-      "resumo": "Pesquisa com 327 profissionais mostra 66% em instituições que usam IA sem integração oficial, contra 44% em janeiro.",
+      "titulo": "Trinta entidades da saúde pedem mais prazo para analisar o marco legal da IA",
+      "resumo": "Grupo quer que o PL 2.338/2023 só seja votado após análise técnica do relatório, ainda não apresentado na comissão especial.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
+      "link": "https://saudedigitalnews.com.br/14/12/2026/30-entidades-da-saude-pedem-prazo-adequado-para-analise-do-marco-legal-da-inteligencia-artificial/"
     },
     {
-      "titulo": "Healthtech brasileira de doenças raras entra em aceleradora da Mayo Clinic",
-      "resumo": "Raras Health, que usa IA para encurtar o diagnóstico de doenças raras, é a única brasileira no Mayo Clinic Platform Accelerate.",
+      "titulo": "Câmara discute implantação da rede de hospitais inteligentes do SUS",
+      "resumo": "Audiência tratou de investimentos e integração de dados; instituto de emergência em São Paulo deve começar a operar em 2029.",
+      "veiculo": "DataPolicy",
+      "link": "https://noticias.datapolicy.co/saude/hospitais-inteligentes-do-sus-investimentos-e-integracao-tecnologica-entram-em-pauta/"
+    },
+    {
+      "titulo": "Médicos usam e pagam mais por IA do que médicas, mostra pesquisa",
+      "resumo": "Levantamento de Afya e Conexa com 551 profissionais aponta uso diário de 36% entre homens e 27% entre mulheres.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/medicos-pagam-mais-ia/"
+    },
+    {
+      "titulo": "Healthtech brasileira Caren entra em programa de inovação do Reino Unido",
+      "resumo": "Empresa está entre as 20 da primeira turma do DigitalHealth.London Pathfinder, que dura dez semanas e vai até fevereiro de 2027.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/raras-health-e-selecionada-para-programa-de-aceleracao-da-mayo-clinic/"
+      "link": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/"
     },
     {
-      "titulo": "Marco legal da IA pode avançar ainda em 2026, mas dúvidas regulatórias persistem",
-      "resumo": "Há pressão para votar o PL 2.338/2023 neste ano, mas aprovação integral é improvável; PL 931/2026 sobre IA na saúde aguarda comissão.",
-      "veiculo": "Futuro da Saúde",
-      "link": "https://futurodasaude.com.br/marco-regulatorio-2026-enquanto-duvidas-regulatorias-persistem/"
+      "titulo": "Clínica de São Paulo usa IA para avaliar o potencial de óvulos na fertilização",
+      "resumo": "Software Magenta dá nota de zero a dez a cada óvulo, com base em mais de 150 mil imagens, como apoio à equipe.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/09/12/2026/inteligencia-artificial-auxilia-na-selecao-de-ovulos-com-maior-potencial-de-desenvolvimento-embrionario/"
     },
     {
-      "titulo": "Sistema com IA e robótica seleciona espermatozoides sem embriologista e resulta em gravidez",
-      "resumo": "O BAIBYS concordou em 95% com a escolha de especialista humano; caso em Paris terminou em parto saudável.",
+      "titulo": "Hospitais que atendem populações vulneráveis conseguem usar IA com segurança?",
+      "resumo": "Parkland Health, em Dallas, suspendeu ferramenta preditiva após atualização alterar resultados e só a religou depois de corrigida.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
-    },
-    {
-      "titulo": "Hospitais americanos apostam em ambulatórios e IA para crescer, aponta pesquisa",
-      "resumo": "Levantamento da Chartis mostra doenças crônicas e triagem de sintomas como principais usos clínicos de IA em avaliação pelos executivos.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
+      "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
     }
   ]
 }
