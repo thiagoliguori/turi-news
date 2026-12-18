@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-15",
-  "geradoEm": "2026-12-15T08:08:21-03:00",
+  "data": "2026-12-18",
+  "geradoEm": "2026-12-18T09:36:38-03:00",
   "itens": [
     {
-      "titulo": "Trinta entidades da saúde pedem mais prazo para analisar o marco legal da IA",
-      "resumo": "Grupo quer que o PL 2.338/2023 só seja votado após análise técnica do relatório, ainda não apresentado na comissão especial.",
+      "titulo": "Câmara aprova urgência para o marco legal da inteligência artificial",
+      "resumo": "Por 298 votos a 154, o PL 2.338/2023 pode ir direto ao plenário, sem relatório apresentado e sob críticas da oposição.",
+      "veiculo": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/politica/camara-aprova-urgencia-do-projeto-que-regulamenta-inteligencia-artificial/"
+    },
+    {
+      "titulo": "Só 6% dos profissionais de saúde dizem que sua instituição adotou IA oficialmente",
+      "resumo": "Pesquisa Opinion Box para a Rivio mostra que 66% trabalham onde a IA é usada sem integração oficial, ante 44% antes.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/14/12/2026/30-entidades-da-saude-pedem-prazo-adequado-para-analise-do-marco-legal-da-inteligencia-artificial/"
+      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
     },
     {
-      "titulo": "Câmara discute implantação da rede de hospitais inteligentes do SUS",
-      "resumo": "Audiência tratou de investimentos e integração de dados; instituto de emergência em São Paulo deve começar a operar em 2029.",
-      "veiculo": "DataPolicy",
-      "link": "https://noticias.datapolicy.co/saude/hospitais-inteligentes-do-sus-investimentos-e-integracao-tecnologica-entram-em-pauta/"
+      "titulo": "Simpósio do Ministério da Saúde trata saúde digital como política de Estado",
+      "resumo": "DataSUS informou que o prontuário eletrônico do cidadão já existe em 85% dos municípios; resumo do paciente chega ao Meu SUS Digital.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/2o-simposio-transformacao-digital-no-sus-acentua-papel-da-saude-digital-como-politica-de-estado-e-projeto-etico-para-reduzir-desigualdades"
     },
     {
-      "titulo": "Médicos usam e pagam mais por IA do que médicas, mostra pesquisa",
-      "resumo": "Levantamento de Afya e Conexa com 551 profissionais aponta uso diário de 36% entre homens e 27% entre mulheres.",
-      "veiculo": "Medicina S/A",
-      "link": "https://medicinasa.com.br/medicos-pagam-mais-ia/"
+      "titulo": "O que a inteligência artificial muda para o paciente",
+      "resumo": "Estudo alemão na NEJM AI com 300 pacientes mostrou consultas mais curtas, com mediana de 25 minutos contra 33.",
+      "veiculo": "Anahp",
+      "link": "https://www.anahp.com.br/saude-da-saude/inteligencia-artificial-na-saude-o-que-muda-para-o-paciente/"
     },
     {
-      "titulo": "Healthtech brasileira Caren entra em programa de inovação do Reino Unido",
-      "resumo": "Empresa está entre as 20 da primeira turma do DigitalHealth.London Pathfinder, que dura dez semanas e vai até fevereiro de 2027.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/11/12/2026/healthtech-brasileira-e-selecionada-para-programa-de-inovacao-do-reino-unido/"
+      "titulo": "Ordens da saúde de Portugal propõem agência nacional para IA na saúde",
+      "resumo": "Dez ordens profissionais pedem órgão independente, registro nacional de sistemas de IA clínica e notificação de incidentes.",
+      "veiculo": "Campeão das Províncias",
+      "link": "https://www.campeaoprovincias.pt/2026/12/17/ordens-da-saude-defendem-criacao-de-agencia-para-inteligencia-artificial/"
     },
     {
-      "titulo": "Clínica de São Paulo usa IA para avaliar o potencial de óvulos na fertilização",
-      "resumo": "Software Magenta dá nota de zero a dez a cada óvulo, com base em mais de 150 mil imagens, como apoio à equipe.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/inteligencia-artificial-auxilia-na-selecao-de-ovulos-com-maior-potencial-de-desenvolvimento-embrionario/"
-    },
-    {
-      "titulo": "Hospitais que atendem populações vulneráveis conseguem usar IA com segurança?",
-      "resumo": "Parkland Health, em Dallas, suspendeu ferramenta preditiva após atualização alterar resultados e só a religou depois de corrigida.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
+      "titulo": "Sistemas de saúde americanos apostam em atendimento ambulatorial e IA para crescer",
+      "resumo": "Pesquisa da Chartis indica que dois terços dos executivos avaliam aquisições e que 42% planejam fechar unidades ou sair de mercados.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
     }
   ]
 }
