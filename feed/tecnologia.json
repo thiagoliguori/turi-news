@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-15",
-  "geradoEm": "2026-12-15T08:08:25-03:00",
+  "data": "2026-12-18",
+  "geradoEm": "2026-12-18T09:36:43-03:00",
   "itens": [
     {
-      "titulo": "IA de raciocínio melhora diagnóstico de doenças raras em ensaio randomizado",
-      "resumo": "Com o modelo RaDaR, a acurácia diagnóstica dos médicos subiu 21,4 pontos percentuais em relação ao uso apenas de busca na internet.",
-      "veiculo": "Nature Medicine",
-      "link": "https://www.nature.com/articles/s41591-026-04765-0"
-    },
-    {
-      "titulo": "ChatGPT passa a ler resultados de exames da Quest e da Labcorp",
-      "resumo": "Usuários nos Estados Unidos podem conectar suas contas dos laboratórios para entender resultados e acompanhar mudanças ao longo do tempo.",
-      "veiculo": "Medical Laboratory Observer",
-      "link": "https://www.mlo-online.com/information-technology/artificial-intelligence/news/55424885/quest-and-labcorp-bring-lab-results-to-chatgpt-health"
-    },
-    {
-      "titulo": "Oura entra em programa americano de IA para insuficiência cardíaca",
-      "resumo": "Fabricante do anel inteligente receberá US$ 2 milhões da ARPA-H para desenvolver ferramenta que detecte piora da doença.",
+      "titulo": "Como a Epic ajuda a redigir lei de Wisconsin para testar IA em saúde",
+      "resumo": "A empresa defendeu que o ambiente de testes de IA funcione de forma independente do conselho médico estadual.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
+      "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/"
     },
     {
-      "titulo": "Novo chefe de tecnologia da FDA vê a IA como apoio aos especialistas",
-      "resumo": "Em entrevista, Jared Seehafer explica por que a tecnologia não é solução mágica para o trabalho dos reguladores.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
-    },
-    {
-      "titulo": "Eric Topol: depois da matemática e da computação, a medicina será a próxima?",
-      "resumo": "Cardiologista prevê mudança radical em ao menos parte da medicina, primeiro gradual e depois repentina, e pede preparação da sociedade.",
-      "veiculo": "Ground Truths",
-      "link": "https://erictopol.substack.com/p/math-and-computer-science-have-been"
-    },
-    {
-      "titulo": "Opinião: escolher a ferramenta de IA é só o começo do trabalho do hospital",
-      "resumo": "Artigo defende supervisão contínua após a implantação, com inventário, revisão a cada mudança e possibilidade de pausa pelo hospital.",
+      "titulo": "AMA propõe regras para estados testarem IA no cuidado clínico",
+      "resumo": "Documento da associação médica americana lista seis elementos centrais para desenhar e avaliar sandboxes estaduais de IA em saúde.",
       "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/the-committee-did-its-job-picking-an-ai-tool-the-job-changed-viewpoint"
+      "link": "https://www.chiefhealthcareexecutive.com/view/states-need-ground-rules-for-testing-ai-in-clinical-care-ama"
+    },
+    {
+      "titulo": "Casa Branca, FDA e estados ainda não sabem como dividir a supervisão da IA em saúde",
+      "resumo": "Em cúpula em Utah, autoridades admitiram a confusão sobre quem regula ferramentas autônomas, sem apresentar soluções imediatas.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/"
+    },
+    {
+      "titulo": "Google lança MedGemma 2, modelo aberto de IA clínica para desenvolvedores",
+      "resumo": "Nova versão consulta prontuários e literatura médica; a família MedGemma passou de 10 milhões de downloads em 18 meses.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
+    },
+    {
+      "titulo": "Coalition for Health AI publica guias contra ciberataques que usam IA",
+      "resumo": "Entidade lançou dois playbooks, um defensivo e um ofensivo, para ajudar hospitais a lidar com ataques potencializados por IA.",
+      "veiculo": "Fierce Healthcare",
+      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs"
+    },
+    {
+      "titulo": "SingHealth vai testar IA médica que explica seus diagnósticos",
+      "resumo": "Modelo de fundação explicável será avaliado primeiro em encaminhamentos de oftalmologia em Singapura.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/asia/singhealth-trial-explainable-medical-ai"
     }
   ]
 }
