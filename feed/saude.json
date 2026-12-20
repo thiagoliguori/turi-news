@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-18",
-  "geradoEm": "2026-12-18T09:36:38-03:00",
+  "data": "2026-12-20",
+  "geradoEm": "2026-12-20T08:08:32-03:00",
   "itens": [
     {
-      "titulo": "Câmara aprova urgência para o marco legal da inteligência artificial",
-      "resumo": "Por 298 votos a 154, o PL 2.338/2023 pode ir direto ao plenário, sem relatório apresentado e sob críticas da oposição.",
-      "veiculo": "CNN Brasil",
-      "link": "https://www.cnnbrasil.com.br/politica/camara-aprova-urgencia-do-projeto-que-regulamenta-inteligencia-artificial/"
-    },
-    {
-      "titulo": "Só 6% dos profissionais de saúde dizem que sua instituição adotou IA oficialmente",
-      "resumo": "Pesquisa Opinion Box para a Rivio mostra que 66% trabalham onde a IA é usada sem integração oficial, ante 44% antes.",
+      "titulo": "Healthtech brasileira recebe R$ 7,6 milhões da FINEP para criar IA em pediatria",
+      "resumo": "A DTO desenvolverá o assistente APIA com Maritaca AI, Hospital das Clínicas da FMUSP e IFRJ, para apoio clínico e educação.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/09/12/2026/uso-de-ia-na-saude-avanca-no-brasil-mas-apenas-6-dos-profissionais-relatam-adocao-oficial-pelas-instituicoes/"
+      "link": "https://saudedigitalnews.com.br/18/12/2026/com-r-76-milhoes-da-finep-healthtech-brasileira-desenvolvera-ia-especializada-em-pediatria/"
     },
     {
-      "titulo": "Simpósio do Ministério da Saúde trata saúde digital como política de Estado",
-      "resumo": "DataSUS informou que o prontuário eletrônico do cidadão já existe em 85% dos municípios; resumo do paciente chega ao Meu SUS Digital.",
+      "titulo": "Trinta entidades da saúde pedem mais prazo para analisar o marco legal da IA",
+      "resumo": "Em pedido conjunto, o setor quer que o PL 2.338/2023 só seja votado após tempo adequado de análise.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/14/12/2026/30-entidades-da-saude-pedem-prazo-adequado-para-analise-do-marco-legal-da-inteligencia-artificial/"
+    },
+    {
+      "titulo": "IA no registro de cirurgias eleva valor das contas na Santa Casa de São Paulo",
+      "resumo": "Ganho foi de 62,1% na ortopedia geral, mas cai para 16,4% após ajuste por área; comparação é observacional.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/18/12/2026/inteligencia-artificial-pode-aumentar-em-ate-60-a-receita-por-cirurgia-nos-hospitais/"
+    },
+    {
+      "titulo": "Entre médicos que usam IA, 44% dos homens pagam por plataforma, ante 21% das mulheres",
+      "resumo": "Pesquisa da Afya com a Conexa ouviu 551 médicos brasileiros; uso diário é de 36% entre homens e 27% entre mulheres.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/medicos-pagam-mais-ia/"
+    },
+    {
+      "titulo": "Mestrado vai formar profissionais do SUS na Amazônia Legal em decisão em saúde",
+      "resumo": "Curso da UFPB, ligado ao projeto SABIA-SUS, oferece 30 vagas e recebe inscrições até 11 de janeiro de 2027.",
       "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/2o-simposio-transformacao-digital-no-sus-acentua-papel-da-saude-digital-como-politica-de-estado-e-projeto-etico-para-reduzir-desigualdades"
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
     },
     {
-      "titulo": "O que a inteligência artificial muda para o paciente",
-      "resumo": "Estudo alemão na NEJM AI com 300 pacientes mostrou consultas mais curtas, com mediana de 25 minutos contra 33.",
-      "veiculo": "Anahp",
-      "link": "https://www.anahp.com.br/saude-da-saude/inteligencia-artificial-na-saude-o-que-muda-para-o-paciente/"
-    },
-    {
-      "titulo": "Ordens da saúde de Portugal propõem agência nacional para IA na saúde",
-      "resumo": "Dez ordens profissionais pedem órgão independente, registro nacional de sistemas de IA clínica e notificação de incidentes.",
-      "veiculo": "Campeão das Províncias",
-      "link": "https://www.campeaoprovincias.pt/2026/12/17/ordens-da-saude-defendem-criacao-de-agencia-para-inteligencia-artificial/"
-    },
-    {
-      "titulo": "Sistemas de saúde americanos apostam em atendimento ambulatorial e IA para crescer",
-      "resumo": "Pesquisa da Chartis indica que dois terços dos executivos avaliam aquisições e que 42% planejam fechar unidades ou sair de mercados.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
+      "titulo": "Radiologista pede cautela antes de enviar exames de imagem a chatbots de IA",
+      "resumo": "Em artigo de opinião, Corbin Pomeranz alerta que a leitura por chatbot pode gerar confusão e ansiedade desnecessária.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/"
     }
   ]
 }
