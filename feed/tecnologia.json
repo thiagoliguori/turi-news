@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-18",
-  "geradoEm": "2026-12-18T09:36:43-03:00",
+  "data": "2026-12-20",
+  "geradoEm": "2026-12-20T08:08:37-03:00",
   "itens": [
     {
-      "titulo": "Como a Epic ajuda a redigir lei de Wisconsin para testar IA em saúde",
-      "resumo": "A empresa defendeu que o ambiente de testes de IA funcione de forma independente do conselho médico estadual.",
+      "titulo": "IA de raciocínio melhora diagnóstico de doenças raras em estudo randomizado",
+      "resumo": "Com o modelo aberto RaDaR, a acurácia dos médicos subiu 21,4 pontos percentuais em relação ao uso só de busca na internet.",
+      "veiculo": "Nature Medicine",
+      "link": "https://www.nature.com/articles/s41591-026-04765-0"
+    },
+    {
+      "titulo": "Ellipsis Health capta US$ 70 milhões para IA que acompanha pacientes",
+      "resumo": "Série B foi coliderada por CVS Health Ventures e Salesforce; a agente Sage contata pacientes entre as consultas.",
+      "veiculo": "VentureBurn",
+      "link": "https://ventureburn.com/ellipsis-health-raises-70m-clinical-ai/"
+    },
+    {
+      "titulo": "O que o Parkland Health aprendeu ao monitorar ferramentas de IA no hospital",
+      "resumo": "O hospital suspendeu um modelo preditivo após atualização alterar resultados e achou ferramenta para adultos em uso num paciente mais jovem.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/"
+      "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
     },
     {
-      "titulo": "AMA propõe regras para estados testarem IA no cuidado clínico",
-      "resumo": "Documento da associação médica americana lista seis elementos centrais para desenhar e avaliar sandboxes estaduais de IA em saúde.",
-      "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/states-need-ground-rules-for-testing-ai-in-clinical-care-ama"
-    },
-    {
-      "titulo": "Casa Branca, FDA e estados ainda não sabem como dividir a supervisão da IA em saúde",
-      "resumo": "Em cúpula em Utah, autoridades admitiram a confusão sobre quem regula ferramentas autônomas, sem apresentar soluções imediatas.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/"
-    },
-    {
-      "titulo": "Google lança MedGemma 2, modelo aberto de IA clínica para desenvolvedores",
-      "resumo": "Nova versão consulta prontuários e literatura médica; a família MedGemma passou de 10 milhões de downloads em 18 meses.",
+      "titulo": "Estados americanos criam regras próprias para IA em saúde",
+      "resumo": "Sem regras federais claras, Washington exige que chatbots se identifiquem e Illinois proíbe IA em decisões terapêuticas.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/"
+      "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
     },
     {
-      "titulo": "Coalition for Health AI publica guias contra ciberataques que usam IA",
-      "resumo": "Entidade lançou dois playbooks, um defensivo e um ofensivo, para ajudar hospitais a lidar com ataques potencializados por IA.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs"
+      "titulo": "Anthropic divulga hipóteses biológicas geradas pelo Claude",
+      "resumo": "A empresa chama os resultados de conjecturas, não de achados; uma delas sugere vírus com código genético fora do padrão.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/"
     },
     {
-      "titulo": "SingHealth vai testar IA médica que explica seus diagnósticos",
-      "resumo": "Modelo de fundação explicável será avaliado primeiro em encaminhamentos de oftalmologia em Singapura.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/asia/singhealth-trial-explainable-medical-ai"
+      "titulo": "STAT examina custo e benefício da IA na análise das coronárias",
+      "resumo": "Reportagem da série sobre quem paga pela IA avalia o uso do FFRCT na cardiologia; texto completo é para assinantes.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/"
     }
   ]
 }
