@@ -1,43 +1,37 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-20",
-  "geradoEm": "2026-12-20T08:08:37-03:00",
+  "data": "2026-12-21",
+  "geradoEm": "2026-12-21T08:15:45-03:00",
   "itens": [
     {
-      "titulo": "IA de raciocínio melhora diagnóstico de doenças raras em estudo randomizado",
-      "resumo": "Com o modelo aberto RaDaR, a acurácia dos médicos subiu 21,4 pontos percentuais em relação ao uso só de busca na internet.",
-      "veiculo": "Nature Medicine",
-      "link": "https://www.nature.com/articles/s41591-026-04765-0"
-    },
-    {
-      "titulo": "Ellipsis Health capta US$ 70 milhões para IA que acompanha pacientes",
-      "resumo": "Série B foi coliderada por CVS Health Ventures e Salesforce; a agente Sage contata pacientes entre as consultas.",
-      "veiculo": "VentureBurn",
-      "link": "https://ventureburn.com/ellipsis-health-raises-70m-clinical-ai/"
-    },
-    {
-      "titulo": "O que o Parkland Health aprendeu ao monitorar ferramentas de IA no hospital",
-      "resumo": "O hospital suspendeu um modelo preditivo após atualização alterar resultados e achou ferramenta para adultos em uso num paciente mais jovem.",
+      "titulo": "Epic ajuda a redigir lei de Wisconsin para pilotos de IA em saúde",
+      "resumo": "A empresa defendeu um sandbox de IA com pouca regulação e independente do conselho de medicina do estado.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
+      "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/"
     },
     {
-      "titulo": "Estados americanos criam regras próprias para IA em saúde",
-      "resumo": "Sem regras federais claras, Washington exige que chatbots se identifiquem e Illinois proíbe IA em decisões terapêuticas.",
+      "titulo": "Novo chefe de tecnologia da FDA vê a IA como apoio aos especialistas da agência",
+      "resumo": "Jared Seehafer é o primeiro vice-comissário de tecnologia da FDA, que amplia a regulação de dispositivos com IA.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
+    },
+    {
+      "titulo": "Quatro estados americanos processam OpenAI, Anthropic e Google por riscos da IA",
+      "resumo": "Ação pede revisão independente antes do lançamento de modelos de alto risco e cita ameaças a infraestrutura crítica, como hospitais.",
+      "veiculo": "Becker's Hospital Review",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/4-states-sue-openai-anthropic-over-ai-risks-to-healthcare-utilities/"
+    },
+    {
+      "titulo": "Sistemas de saúde apostam em atendimento ambulatorial e IA para crescer",
+      "resumo": "Pesquisa da Chartis mostra executivos querendo IA clínica em doenças crônicas e triagem; hoje o uso ainda é administrativo.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/"
+      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
     },
     {
-      "titulo": "Anthropic divulga hipóteses biológicas geradas pelo Claude",
-      "resumo": "A empresa chama os resultados de conjecturas, não de achados; uma delas sugere vírus com código genético fora do padrão.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/"
-    },
-    {
-      "titulo": "STAT examina custo e benefício da IA na análise das coronárias",
-      "resumo": "Reportagem da série sobre quem paga pela IA avalia o uso do FFRCT na cardiologia; texto completo é para assinantes.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/"
+      "titulo": "Current Health capta US$ 17 milhões para monitorar em casa pacientes de terapias contra câncer",
+      "resumo": "Plataforma de IA usa wearables liberados pela FDA; empresa foi escolhida para o desafio READI-Home da agência.",
+      "veiculo": "Fierce Healthcare",
+      "link": "https://fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies"
     }
   ]
 }
