@@ -1,43 +1,37 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-20",
-  "geradoEm": "2026-12-20T08:08:32-03:00",
+  "data": "2026-12-21",
+  "geradoEm": "2026-12-21T08:15:41-03:00",
   "itens": [
     {
-      "titulo": "Healthtech brasileira recebe R$ 7,6 milhões da FINEP para criar IA em pediatria",
-      "resumo": "A DTO desenvolverá o assistente APIA com Maritaca AI, Hospital das Clínicas da FMUSP e IFRJ, para apoio clínico e educação.",
+      "titulo": "MSD transforma IA em estratégia global na indústria farmacêutica",
+      "resumo": "Plataforma interna GPTeal soma mais de 1.100 usuários ativos no Brasil e cerca de 1,5 milhão de prompts.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/18/12/2026/com-r-76-milhoes-da-finep-healthtech-brasileira-desenvolvera-ia-especializada-em-pediatria/"
+      "link": "https://saudedigitalnews.com.br/17/12/2026/msd-transforma-ia-em-estrategia-global-e-acelera-inovacao-na-industria-farmaceutica/"
     },
     {
-      "titulo": "Trinta entidades da saúde pedem mais prazo para analisar o marco legal da IA",
-      "resumo": "Em pedido conjunto, o setor quer que o PL 2.338/2023 só seja votado após tempo adequado de análise.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/14/12/2026/30-entidades-da-saude-pedem-prazo-adequado-para-analise-do-marco-legal-da-inteligencia-artificial/"
-    },
-    {
-      "titulo": "IA no registro de cirurgias eleva valor das contas na Santa Casa de São Paulo",
-      "resumo": "Ganho foi de 62,1% na ortopedia geral, mas cai para 16,4% após ajuste por área; comparação é observacional.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/18/12/2026/inteligencia-artificial-pode-aumentar-em-ate-60-a-receita-por-cirurgia-nos-hospitais/"
-    },
-    {
-      "titulo": "Entre médicos que usam IA, 44% dos homens pagam por plataforma, ante 21% das mulheres",
-      "resumo": "Pesquisa da Afya com a Conexa ouviu 551 médicos brasileiros; uso diário é de 36% entre homens e 27% entre mulheres.",
-      "veiculo": "Medicina S/A",
-      "link": "https://medicinasa.com.br/medicos-pagam-mais-ia/"
-    },
-    {
-      "titulo": "Mestrado vai formar profissionais do SUS na Amazônia Legal em decisão em saúde",
-      "resumo": "Curso da UFPB, ligado ao projeto SABIA-SUS, oferece 30 vagas e recebe inscrições até 11 de janeiro de 2027.",
+      "titulo": "Simpósio reforça saúde digital no SUS como política de Estado",
+      "resumo": "OPAS/OMS pediu governança sólida para IA no setor público; Sumário Internacional do Paciente chega ao Meu SUS Digital em dezembro.",
       "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mestrado-vai-qualificar-profissionais-do-sus-para-a-tomada-de-decisao-em-saude-na-amazonia-legal"
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/2o-simposio-transformacao-digital-no-sus-acentua-papel-da-saude-digital-como-politica-de-estado-e-projeto-etico-para-reduzir-desigualdades"
     },
     {
-      "titulo": "Radiologista pede cautela antes de enviar exames de imagem a chatbots de IA",
-      "resumo": "Em artigo de opinião, Corbin Pomeranz alerta que a leitura por chatbot pode gerar confusão e ansiedade desnecessária.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/"
+      "titulo": "Omint Saúde lança ecossistema digital com IA para gestão de saúde corporativa",
+      "resumo": "O Omint Hub reúne sete funcionalidades integradas de análise de dados para empresas acompanharem a saúde dos colaboradores.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/17/12/2026/omint-saude-lanca-ecossistema-digital-para-apoiar-decisoes-empresariais-com-inteligencia-de-dados-e-gestao-integrada-da-saude/"
+    },
+    {
+      "titulo": "AMA propõe regras básicas para estados testarem IA no cuidado clínico",
+      "resumo": "Documento lista seis elementos para sandboxes regulatórios estaduais; Utah, Texas e Arizona já têm leis ou modelos semelhantes.",
+      "veiculo": "Chief Healthcare Executive",
+      "link": "https://www.chiefhealthcareexecutive.com/view/states-need-ground-rules-for-testing-ai-in-clinical-care-ama"
+    },
+    {
+      "titulo": "Utah renova por mais um ano piloto de renovação de receitas por IA da Doctronic",
+      "resumo": "Na fase atual do programa, um profissional licenciado precisa autorizar cada renovação antes de a receita chegar à farmácia.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/doctronic-utah-renew-ai-prescription-pilot"
     }
   ]
 }
