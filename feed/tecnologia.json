@@ -1,37 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-21",
-  "geradoEm": "2026-12-21T08:15:45-03:00",
+  "data": "2026-12-22",
+  "geradoEm": "2026-12-22T09:35:50-03:00",
   "itens": [
     {
-      "titulo": "Epic ajuda a redigir lei de Wisconsin para pilotos de IA em saúde",
-      "resumo": "A empresa defendeu um sandbox de IA com pouca regulação e independente do conselho de medicina do estado.",
+      "titulo": "Autoridades federais dos EUA ampliam apuração sobre bloqueio de informações pela Epic",
+      "resumo": "Inspetoria do HHS faz nova rodada de consultas, e a FTC procurou hospitais clientes e concorrentes; ainda não há conclusão.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/"
+      "link": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/"
     },
     {
-      "titulo": "Novo chefe de tecnologia da FDA vê a IA como apoio aos especialistas da agência",
-      "resumo": "Jared Seehafer é o primeiro vice-comissário de tecnologia da FDA, que amplia a regulação de dispositivos com IA.",
+      "titulo": "A IA clínica vai encarecer ou baratear a saúde? Economista investiga",
+      "resumo": "Hannah Neprash, da Universidade de Minnesota, explica a dificuldade de atribuir um valor em dólares às ferramentas de IA.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/"
+      "link": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/"
     },
     {
-      "titulo": "Quatro estados americanos processam OpenAI, Anthropic e Google por riscos da IA",
-      "resumo": "Ação pede revisão independente antes do lançamento de modelos de alto risco e cita ameaças a infraestrutura crítica, como hospitais.",
-      "veiculo": "Becker's Hospital Review",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/4-states-sue-openai-anthropic-over-ai-risks-to-healthcare-utilities/"
-    },
-    {
-      "titulo": "Sistemas de saúde apostam em atendimento ambulatorial e IA para crescer",
-      "resumo": "Pesquisa da Chartis mostra executivos querendo IA clínica em doenças crônicas e triagem; hoje o uso ainda é administrativo.",
+      "titulo": "Seis em cada dez hospitais americanos usam IA no faturamento, aponta KFF",
+      "resumo": "Entre os hospitais pesquisados, 45% usam IA para gerar códigos de cobrança e 30% para redigir pedidos de autorização prévia.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/"
+      "link": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/"
     },
     {
-      "titulo": "Current Health capta US$ 17 milhões para monitorar em casa pacientes de terapias contra câncer",
-      "resumo": "Plataforma de IA usa wearables liberados pela FDA; empresa foi escolhida para o desafio READI-Home da agência.",
-      "veiculo": "Fierce Healthcare",
-      "link": "https://fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies"
+      "titulo": "Enfermagem precisa participar do desenvolvimento da IA, dizem executivos",
+      "resumo": "A rede Mercy fez mais de 40 ajustes em ferramenta de passagem de plantão em 30 dias, ouvindo enfermeiros.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/"
+    },
+    {
+      "titulo": "Oura conclui compra da Counsel Health por US$ 625 milhões",
+      "resumo": "A fabricante de anéis inteligentes passa a ter uma empresa de atenção primária virtual que usa chatbot de IA.",
+      "veiculo": "Healthcare Dive",
+      "link": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/"
+    },
+    {
+      "titulo": "Agentes de IA ainda não conseguem raciocinar sobre ciência, indicam experimentos",
+      "resumo": "Cientistas reunidos na conferência NeurIPS mostraram exemplos de capacidades irregulares da IA em tarefas de pesquisa.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/"
     }
   ]
 }
