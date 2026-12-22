@@ -1,37 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-21",
-  "geradoEm": "2026-12-21T08:15:41-03:00",
+  "data": "2026-12-22",
+  "geradoEm": "2026-12-22T09:35:45-03:00",
   "itens": [
     {
-      "titulo": "MSD transforma IA em estratégia global na indústria farmacêutica",
-      "resumo": "Plataforma interna GPTeal soma mais de 1.100 usuários ativos no Brasil e cerca de 1,5 milhão de prompts.",
+      "titulo": "Câmara adia votação do marco legal da inteligência artificial para fevereiro de 2027",
+      "resumo": "Líderes acertaram votar o PL 2.338/2023 na primeira semana de fevereiro; mudanças feitas pelos deputados voltam ao Senado.",
+      "veiculo": "Correio Braziliense",
+      "link": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html"
+    },
+    {
+      "titulo": "Nova Plataforma Nacional de Pesquisa com Seres Humanos vai substituir a Plataforma Brasil",
+      "resumo": "Sistema do Ministério da Saúde entra de forma gradual; a consulta pública recebeu 5.856 contribuições.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/17/12/2026/msd-transforma-ia-em-estrategia-global-e-acelera-inovacao-na-industria-farmaceutica/"
+      "link": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/"
     },
     {
-      "titulo": "Simpósio reforça saúde digital no SUS como política de Estado",
-      "resumo": "OPAS/OMS pediu governança sólida para IA no setor público; Sumário Internacional do Paciente chega ao Meu SUS Digital em dezembro.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/2o-simposio-transformacao-digital-no-sus-acentua-papel-da-saude-digital-como-politica-de-estado-e-projeto-etico-para-reduzir-desigualdades"
+      "titulo": "Aluno da USP cria ferramenta que integra bases de dados do SUS",
+      "resumo": "Projeto de estudante de medicina cruza registros do DataSUS e do Inca para apoiar pesquisa e políticas públicas.",
+      "veiculo": "Jornal da USP",
+      "link": "https://jornal.usp.br/radio-usp/aluno-da-usp-desenvolve-ferramenta-que-transforma-dados-do-sus-em-informacoes-para-a-saude-publica/"
     },
     {
-      "titulo": "Omint Saúde lança ecossistema digital com IA para gestão de saúde corporativa",
-      "resumo": "O Omint Hub reúne sete funcionalidades integradas de análise de dados para empresas acompanharem a saúde dos colaboradores.",
+      "titulo": "Opinião: com 63 núcleos de telessaúde, o gargalo do SUS passou a ser o especialista",
+      "resumo": "Artigo aponta que as teleconsultas com especialistas subiram de cerca de 657 mil em 2022 para 1,63 milhão em 2025.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/17/12/2026/omint-saude-lanca-ecossistema-digital-para-apoiar-decisoes-empresariais-com-inteligencia-de-dados-e-gestao-integrada-da-saude/"
+      "link": "https://saudedigitalnews.com.br/17/12/2026/com-63-nucleos-de-telessaude-o-gargalo-do-sus-passou-a-ser-o-especialista/"
     },
     {
-      "titulo": "AMA propõe regras básicas para estados testarem IA no cuidado clínico",
-      "resumo": "Documento lista seis elementos para sandboxes regulatórios estaduais; Utah, Texas e Arizona já têm leis ou modelos semelhantes.",
+      "titulo": "Chatbots de IA acolhem bem, mas falham ao avaliar risco de suicídio, aponta revisão",
+      "resumo": "Revisão de 29 estudos mostra que os chatbots raramente perguntam sobre intenção, plano ou acesso a meios letais.",
+      "veiculo": "UC Davis Health",
+      "link": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12"
+    },
+    {
+      "titulo": "CEO da AMA prevê que responsabilidade pela IA será um dos grandes temas de 2027",
+      "resumo": "Pesquisa da entidade indica que cerca de 81% dos médicos americanos dizem usar IA no trabalho.",
       "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/states-need-ground-rules-for-testing-ai-in-clinical-care-ama"
-    },
-    {
-      "titulo": "Utah renova por mais um ano piloto de renovação de receitas por IA da Doctronic",
-      "resumo": "Na fase atual do programa, um profissional licenciado precisa autorizar cada renovação antes de a receita chegar à farmácia.",
-      "veiculo": "MobiHealthNews",
-      "link": "https://www.mobihealthnews.com/news/doctronic-utah-renew-ai-prescription-pilot"
+      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
     }
   ]
 }
