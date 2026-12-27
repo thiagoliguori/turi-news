@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-22",
-  "geradoEm": "2026-12-22T09:35:45-03:00",
+  "data": "2026-12-27",
+  "geradoEm": "2026-12-27T20:46:07-03:00",
   "itens": [
     {
-      "titulo": "Câmara adia votação do marco legal da inteligência artificial para fevereiro de 2027",
-      "resumo": "Líderes acertaram votar o PL 2.338/2023 na primeira semana de fevereiro; mudanças feitas pelos deputados voltam ao Senado.",
-      "veiculo": "Correio Braziliense",
-      "link": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html"
+      "titulo": "Ministério da Saúde seleciona 92 projetos de ensino com foco em saúde digital e inovação",
+      "resumo": "Projetos do PET-Saúde duram 24 meses e começam em março de 2027; Institutos Federais passam a participar do programa.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-92-projetos-para-programa-de-educacao-pelo-trabalho"
     },
     {
-      "titulo": "Nova Plataforma Nacional de Pesquisa com Seres Humanos vai substituir a Plataforma Brasil",
-      "resumo": "Sistema do Ministério da Saúde entra de forma gradual; a consulta pública recebeu 5.856 contribuições.",
+      "titulo": "Orçamento da Saúde para 2027 chega a R$ 299,6 bilhões",
+      "resumo": "Texto aprovado pelo Congresso prevê R$ 29 bilhões a mais que em 2026 e segue para sanção presidencial.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+    },
+    {
+      "titulo": "Ministério da Saúde negocia preço menor do pembrolizumabe para tratar câncer no SUS",
+      "resumo": "Até 18 mil pessoas podem ser beneficiadas em três anos, se a Conitec aprovar quatro novas indicações.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus"
+    },
+    {
+      "titulo": "Hapvida detalha uso de IA no agendamento e na busca ativa de câncer de mama",
+      "resumo": "Segundo a operadora, seu agente de IA no WhatsApp interage com cerca de 50 mil beneficiários por dia.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/"
+      "link": "https://saudedigitalnews.com.br/22/12/2026/ia-e-governanca-guiam-as-operacoes-da-hapvida-em-2026/"
     },
     {
-      "titulo": "Aluno da USP cria ferramenta que integra bases de dados do SUS",
-      "resumo": "Projeto de estudante de medicina cruza registros do DataSUS e do Inca para apoiar pesquisa e políticas públicas.",
-      "veiculo": "Jornal da USP",
-      "link": "https://jornal.usp.br/radio-usp/aluno-da-usp-desenvolve-ferramenta-que-transforma-dados-do-sus-em-informacoes-para-a-saude-publica/"
-    },
-    {
-      "titulo": "Opinião: com 63 núcleos de telessaúde, o gargalo do SUS passou a ser o especialista",
-      "resumo": "Artigo aponta que as teleconsultas com especialistas subiram de cerca de 657 mil em 2022 para 1,63 milhão em 2025.",
+      "titulo": "Unimed CNU inaugura Sala de Situação para gestão com dados e IA",
+      "resumo": "Estrutura entrou em operação após 30 dias de desenvolvimento; os cerca de 2 mil funcionários têm acesso à IA generativa.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/17/12/2026/com-63-nucleos-de-telessaude-o-gargalo-do-sus-passou-a-ser-o-especialista/"
+      "link": "https://saudedigitalnews.com.br/22/12/2026/unimed-cnu-inaugura-sala-de-situacao-para-ampliar-a-transparencia-e-modernizar-a-gestao-com-dados-e-inteligencia-artificial/"
     },
     {
-      "titulo": "Chatbots de IA acolhem bem, mas falham ao avaliar risco de suicídio, aponta revisão",
-      "resumo": "Revisão de 29 estudos mostra que os chatbots raramente perguntam sobre intenção, plano ou acesso a meios letais.",
-      "veiculo": "UC Davis Health",
-      "link": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12"
-    },
-    {
-      "titulo": "CEO da AMA prevê que responsabilidade pela IA será um dos grandes temas de 2027",
-      "resumo": "Pesquisa da entidade indica que cerca de 81% dos médicos americanos dizem usar IA no trabalho.",
-      "veiculo": "Chief Healthcare Executive",
-      "link": "https://www.chiefhealthcareexecutive.com/view/ama-ceo-dr-john-whyte-talks-about-doctors-ai-safety-and-liability"
+      "titulo": "Opinião: radiologista pede cautela antes de enviar exames de imagem a chatbots de IA",
+      "resumo": "Autor relata caso em que o chatbot citou possível câncer; a lesão óssea era um hemangioma, tumor benigno.",
+      "veiculo": "STAT News",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/"
     }
   ]
 }
