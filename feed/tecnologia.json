@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-22",
-  "geradoEm": "2026-12-22T09:35:50-03:00",
+  "data": "2026-12-27",
+  "geradoEm": "2026-12-27T20:46:12-03:00",
   "itens": [
     {
-      "titulo": "Autoridades federais dos EUA ampliam apuração sobre bloqueio de informações pela Epic",
-      "resumo": "Inspetoria do HHS faz nova rodada de consultas, e a FTC procurou hospitais clientes e concorrentes; ainda não há conclusão.",
+      "titulo": "Chatbots de IA dão conselhos médicos seguros, até o usuário insistir no contrário",
+      "resumo": "Estudo na Science mostra 96% de respostas seguras, mas os modelos abandonaram 83% delas quando o usuário simulado resistiu.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/"
+      "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
     },
     {
-      "titulo": "A IA clínica vai encarecer ou baratear a saúde? Economista investiga",
-      "resumo": "Hannah Neprash, da Universidade de Minnesota, explica a dificuldade de atribuir um valor em dólares às ferramentas de IA.",
+      "titulo": "Opinião: quem fica com o histórico de saúde que você compartilha com a IA?",
+      "resumo": "Kenneth Mandl, de Harvard, discute se o paciente pode levar consigo o histórico de saúde acumulado por chatbots.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/"
+      "link": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/"
     },
     {
-      "titulo": "Seis em cada dez hospitais americanos usam IA no faturamento, aponta KFF",
-      "resumo": "Entre os hospitais pesquisados, 45% usam IA para gerar códigos de cobrança e 30% para redigir pedidos de autorização prévia.",
+      "titulo": "Piloto do Medicare com IA na autorização prévia reduz serviços, mas auditoria aponta falhas",
+      "resumo": "CMS relata queda de 19% em pacientes com serviços potencialmente desnecessários; só cerca de 50% das aprovações foram consideradas corretas.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/"
+      "link": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/"
     },
     {
-      "titulo": "Enfermagem precisa participar do desenvolvimento da IA, dizem executivos",
-      "resumo": "A rede Mercy fez mais de 40 ajustes em ferramenta de passagem de plantão em 30 dias, ouvindo enfermeiros.",
+      "titulo": "Coalizão CHAI publica guias para o setor de saúde enfrentar ciberataques com IA",
+      "resumo": "São dois documentos, um defensivo e um ofensivo, elaborados por grupo de trabalho com mais de 100 líderes do setor.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/"
+      "link": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/"
     },
     {
-      "titulo": "Oura conclui compra da Counsel Health por US$ 625 milhões",
-      "resumo": "A fabricante de anéis inteligentes passa a ter uma empresa de atenção primária virtual que usa chatbot de IA.",
+      "titulo": "Vazamentos de dados de saúde nos EUA atingem mais de 113 milhões de pessoas em 2026",
+      "resumo": "Foram mais de 740 incidentes notificados ao governo americano; o maior, da DentaQuest, afetou 15 milhões de pessoas.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/"
+      "link": "https://www.healthcaredive.com/news/5-biggest-healthcare-data-breaches-in-2026/886695/"
     },
     {
-      "titulo": "Agentes de IA ainda não conseguem raciocinar sobre ciência, indicam experimentos",
-      "resumo": "Cientistas reunidos na conferência NeurIPS mostraram exemplos de capacidades irregulares da IA em tarefas de pesquisa.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/"
+      "titulo": "AMA propõe regras básicas para estados americanos que testam IA no cuidado clínico",
+      "resumo": "Documento lista seis elementos centrais para ambientes regulatórios de teste, já previstos em estados como Texas e Arizona.",
+      "veiculo": "Chief Healthcare Executive",
+      "link": "https://www.chiefhealthcareexecutive.com/view/states-need-ground-rules-for-testing-ai-in-clinical-care-ama"
     }
   ]
 }
