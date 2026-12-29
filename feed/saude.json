@@ -1,43 +1,43 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-27",
-  "geradoEm": "2026-12-27T20:46:07-03:00",
+  "data": "2026-12-29",
+  "geradoEm": "2026-12-29T11:59:01-03:00",
   "itens": [
     {
-      "titulo": "Ministério da Saúde seleciona 92 projetos de ensino com foco em saúde digital e inovação",
-      "resumo": "Projetos do PET-Saúde duram 24 meses e começam em março de 2027; Institutos Federais passam a participar do programa.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-92-projetos-para-programa-de-educacao-pelo-trabalho"
+      "titulo": "Brasil deve fechar 2026 com o menor número de casos de malária em 48 anos",
+      "resumo": "Foram cerca de 95,6 mil casos até 8 de dezembro; em 2025, o país registrou aproximadamente 118 mil.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/malaria-2026/"
     },
     {
-      "titulo": "Orçamento da Saúde para 2027 chega a R$ 299,6 bilhões",
-      "resumo": "Texto aprovado pelo Congresso prevê R$ 29 bilhões a mais que em 2026 e segue para sanção presidencial.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+      "titulo": "SUS destina mais de R$ 1,5 bilhão a transplantes de medula óssea",
+      "resumo": "Valor cobre 2023 a julho de 2026; o país tem 152 estabelecimentos autorizados a realizar o procedimento.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/sus-transplantes-medula-ossea/"
     },
     {
-      "titulo": "Ministério da Saúde negocia preço menor do pembrolizumabe para tratar câncer no SUS",
-      "resumo": "Até 18 mil pessoas podem ser beneficiadas em três anos, se a Conitec aprovar quatro novas indicações.",
-      "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus"
-    },
-    {
-      "titulo": "Hapvida detalha uso de IA no agendamento e na busca ativa de câncer de mama",
-      "resumo": "Segundo a operadora, seu agente de IA no WhatsApp interage com cerca de 50 mil beneficiários por dia.",
+      "titulo": "Hospital Alemão Oswaldo Cruz defende medir o tempo de retomada da assistência após ciberataques",
+      "resumo": "Instituição também criou um comitê multidisciplinar de governança de IA, segundo Thiago Cachello, do hospital.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/22/12/2026/ia-e-governanca-guiam-as-operacoes-da-hapvida-em-2026/"
+      "link": "https://saudedigitalnews.com.br/26/12/2026/capacidade-de-restabelecimento-rapido-da-assistencia-torna-se-a-nova-metrica-de-ciberseguranca-hospitalar/"
     },
     {
-      "titulo": "Unimed CNU inaugura Sala de Situação para gestão com dados e IA",
-      "resumo": "Estrutura entrou em operação após 30 dias de desenvolvimento; os cerca de 2 mil funcionários têm acesso à IA generativa.",
+      "titulo": "A.C.Camargo tem seis acordos com farmacêuticas que atrelam pagamento ao resultado do medicamento",
+      "resumo": "Modelo em oncologia depende de processos e dados estruturados; o Escritório de Valor da instituição reúne 12 profissionais.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/22/12/2026/unimed-cnu-inaugura-sala-de-situacao-para-ampliar-a-transparencia-e-modernizar-a-gestao-com-dados-e-inteligencia-artificial/"
+      "link": "https://saudedigitalnews.com.br/26/12/2026/estruturacao-de-processos-e-dados-viabiliza-acordos-de-pagamento-por-desfecho-no-tratamento-oncologico/"
     },
     {
-      "titulo": "Opinião: radiologista pede cautela antes de enviar exames de imagem a chatbots de IA",
-      "resumo": "Autor relata caso em que o chatbot citou possível câncer; a lesão óssea era um hemangioma, tumor benigno.",
-      "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/"
+      "titulo": "Ministério da Saúde seleciona 194 instituições para projetos de oncologia e pessoa com deficiência",
+      "resumo": "Selecionadas podem captar até R$ 554,4 milhões para 259 projetos do Pronon e do Pronas/PCD.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-194-instituicoes-para-receber-recursos-destinados-a-projetos-de-oncologia-e-atencao-a-pessoa-com-deficiencia"
+    },
+    {
+      "titulo": "Nova Plataforma Nacional de Pesquisa com Seres Humanos vai substituir a Plataforma Brasil",
+      "resumo": "Troca será gradual; a fase inicial de consulta pública do sistema recebeu 5.856 contribuições.",
+      "veiculo": "Saúde Digital News",
+      "link": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/"
     }
   ]
 }
