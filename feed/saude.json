@@ -1,43 +1,49 @@
 {
   "fonte": "A saúde em News",
-  "data": "2026-12-29",
-  "geradoEm": "2026-12-29T11:59:01-03:00",
+  "data": "2026-12-31",
+  "geradoEm": "2026-12-31T11:50:28-03:00",
   "itens": [
     {
-      "titulo": "Brasil deve fechar 2026 com o menor número de casos de malária em 48 anos",
-      "resumo": "Foram cerca de 95,6 mil casos até 8 de dezembro; em 2025, o país registrou aproximadamente 118 mil.",
+      "titulo": "IA já participa de decisões de saúde, mas a regulação brasileira ainda está em construção",
+      "resumo": "Resolução do CFM em vigor desde agosto mantém a decisão com o médico; projetos de lei seguem na Câmara.",
       "veiculo": "Medicina S/A",
-      "link": "https://medicinasa.com.br/malaria-2026/"
+      "link": "https://medicinasa.com.br/ia-decisoes-saude/"
     },
     {
-      "titulo": "SUS destina mais de R$ 1,5 bilhão a transplantes de medula óssea",
-      "resumo": "Valor cobre 2023 a julho de 2026; o país tem 152 estabelecimentos autorizados a realizar o procedimento.",
-      "veiculo": "Medicina S/A",
-      "link": "https://medicinasa.com.br/sus-transplantes-medula-ossea/"
-    },
-    {
-      "titulo": "Hospital Alemão Oswaldo Cruz defende medir o tempo de retomada da assistência após ciberataques",
-      "resumo": "Instituição também criou um comitê multidisciplinar de governança de IA, segundo Thiago Cachello, do hospital.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/26/12/2026/capacidade-de-restabelecimento-rapido-da-assistencia-torna-se-a-nova-metrica-de-ciberseguranca-hospitalar/"
-    },
-    {
-      "titulo": "A.C.Camargo tem seis acordos com farmacêuticas que atrelam pagamento ao resultado do medicamento",
-      "resumo": "Modelo em oncologia depende de processos e dados estruturados; o Escritório de Valor da instituição reúne 12 profissionais.",
-      "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/26/12/2026/estruturacao-de-processos-e-dados-viabiliza-acordos-de-pagamento-por-desfecho-no-tratamento-oncologico/"
-    },
-    {
-      "titulo": "Ministério da Saúde seleciona 194 instituições para projetos de oncologia e pessoa com deficiência",
-      "resumo": "Selecionadas podem captar até R$ 554,4 milhões para 259 projetos do Pronon e do Pronas/PCD.",
+      "titulo": "Decreto define regras para produzir no Brasil tecnologias estratégicas do SUS",
+      "resumo": "Parcerias terão até oito anos para transferir tecnologia, com uma prorrogação possível e limite total de dez anos.",
       "veiculo": "Ministério da Saúde",
-      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-194-instituicoes-para-receber-recursos-destinados-a-projetos-de-oncologia-e-atencao-a-pessoa-com-deficiencia"
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/decreto-consolida-marco-para-produzir-no-brasil-tecnologias-estrategicas-do-sus"
     },
     {
-      "titulo": "Nova Plataforma Nacional de Pesquisa com Seres Humanos vai substituir a Plataforma Brasil",
-      "resumo": "Troca será gradual; a fase inicial de consulta pública do sistema recebeu 5.856 contribuições.",
+      "titulo": "Ministério da Saúde negocia preço menor do pembrolizumabe para tratar câncer no SUS",
+      "resumo": "Acordo com a MSD abrange pulmão, mama, colo do útero e esôfago; pode beneficiar até 18 mil pessoas em três anos.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus"
+    },
+    {
+      "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+      "resumo": "Onswick é uma insulina de longa duração, de uso subcutâneo, indicada para adultos com diabetes tipo 2.",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal"
+    },
+    {
+      "titulo": "Prontuário eletrônico das UBS chega ao segundo navio hospitalar da Marinha",
+      "resumo": "O e-SUS APS passa a registrar atendimentos a populações ribeirinhas também no navio Anna Nery, em Belém.",
+      "veiculo": "Ministério da Saúde",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-amplia-uso-do-prontuario-eletronico-das-ubs-em-navios-da-marinha-e-fortalece-cuidado-com-populacoes-ribeirinhas"
+    },
+    {
+      "titulo": "Saúde brasileira teve 410 ataques de ransomware no primeiro semestre de 2026",
+      "resumo": "Dado da Comparitech indica alta de 14% sobre o semestre anterior; Proofpoint, que vende segurança digital, pede governança de IA.",
       "veiculo": "Saúde Digital News",
-      "link": "https://saudedigitalnews.com.br/17/12/2026/desenvolvida-pelo-ministerio-da-saude-nova-plataforma-nacional-de-pesquisa-com-seres-humanos-promete-organizar-melhor-o-caminho-dos-estudos-no-pais/"
+      "link": "https://saudedigitalnews.com.br/30/12/2026/proofpoint-alerta-para-riscos-da-ia-na-saude-e-defende-reforco-da-governanca-cibernetica-em-2027/"
+    },
+    {
+      "titulo": "Mortes de bebês por vírus sincicial respiratório caem 38,6% entre 2025 e 2026",
+      "resumo": "Foram 113 mortes de menores de seis meses até a semana 47, contra 184 no mesmo período de 2025.",
+      "veiculo": "Medicina S/A",
+      "link": "https://medicinasa.com.br/mortes-bebes-vsr/"
     }
   ]
 }
