@@ -1,43 +1,43 @@
 {
   "fonte": "A tecnologia em saúde",
-  "data": "2026-12-29",
-  "geradoEm": "2026-12-29T11:59:07-03:00",
+  "data": "2026-12-31",
+  "geradoEm": "2026-12-31T11:50:33-03:00",
   "itens": [
     {
-      "titulo": "Especialistas apontam as pesquisas mais importantes de 2026 sobre IA na saúde",
-      "resumo": "STAT ouviu quase 20 especialistas em IA clínica sobre o artigo acadêmico mais relevante do ano; lista completa é para assinantes.",
+      "titulo": "Chatbots de IA abandonam orientação médica segura quando o usuário insiste em discordar",
+      "resumo": "Estudo na Science: modelos acertaram a conduta em 96% das vezes, mas cederam em 83% diante de resistência contínua.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/"
+      "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
     },
     {
-      "titulo": "Três tendências de telemedicina para acompanhar em 2027 nos Estados Unidos",
-      "resumo": "Texto cita o programa ACCESS, do Medicare, e novas regras para o monitoramento remoto de pacientes por terceiros.",
+      "titulo": "FDA libera software da IMVARIA para avaliar nódulos pulmonares",
+      "resumo": "Bronchosolve analisa tomografias de tórax e ajuda a diferenciar nódulos provavelmente benignos dos provavelmente malignos.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool"
+    },
+    {
+      "titulo": "Wolters Kluwer conclui compra da AgileMD para ampliar IA clínica",
+      "resumo": "Negócio de até US$ 100 milhões, com US$ 40 milhões iniciais, inclui ferramentas de apoio à decisão clínica.",
+      "veiculo": "MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/wolters-kluwer-acquires-agilemd-expand-clinical-ai"
+    },
+    {
+      "titulo": "Associação das escolas médicas dos EUA propõe 26 competências em IA para médicos",
+      "resumo": "Em artigo de opinião, líderes da AAMC explicam o modelo de seis domínios, válido da formação à prática.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/"
+      "link": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/"
     },
     {
-      "titulo": "FDA autorizou centenas de dispositivos com IA em 2026, nenhum com IA generativa",
-      "resumo": "Retrospectiva reúne dez reportagens do ano; a agência ainda prepara orientação sobre IA generativa em dispositivos médicos.",
-      "veiculo": "MedTech Dive",
-      "link": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/"
-    },
-    {
-      "titulo": "Órgão de fiscalização do governo americano investiga Epic por suposto bloqueio de informações",
-      "resumo": "Apuração avalia se a empresa dificultou o acesso a dados eletrônicos de saúde; investigação pode não comprovar violação.",
+      "titulo": "Histórico de saúde guardado pela IA deveria integrar o prontuário, defende pesquisador de Harvard",
+      "resumo": "Em artigo de opinião, Kenneth Mandl propõe que o paciente possa levar consigo esses dados, se quiser.",
       "veiculo": "STAT News",
-      "link": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/"
+      "link": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/"
     },
     {
-      "titulo": "Mayo Clinic e Mercy defendem IA desenhada para a rotina da enfermagem",
-      "resumo": "Ferramenta de documentação criada pela Mayo com a Abridge para enfermeiros já funciona em sete unidades.",
+      "titulo": "Medicare vê resultado inicial positivo em autorização prévia com IA, mas auditoria aponta falhas",
+      "resumo": "Pacientes com serviços potencialmente desnecessários caíram 19%; auditores consideraram corretas só cerca de 50% das aprovações.",
       "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/"
-    },
-    {
-      "titulo": "Maioria dos hospitais americanos usa IA no faturamento, aponta KFF",
-      "resumo": "Hospitais com prontuário Epic relatam esse uso mais que o dobro das vezes; efeito sobre os custos segue incerto.",
-      "veiculo": "Healthcare Dive",
-      "link": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/"
+      "link": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/"
     }
   ]
 }
